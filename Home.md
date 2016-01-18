@@ -1,7 +1,3 @@
 Welcome to the Theseus Services wiki!
 
-Texture PSD files accessible [here](http://arma.theseus-aegis.com/resources/TheseusServices).
-- User: `tacs_sources`
-- Password: `sourc3stacs`
-
-You may use the texture PSD files in accordance the GNU General Public License ([GPLv2](https://github.com/jonpas/TheseusServices/blob/master/LICENSE)) only.
+Texture PSD files are accessible [here](http://arma.theseus-aegis.com/resources/TheseusServices) for any contributions or your own modifications so long as the changes you make are open to the public in accordance to the GNU General Public License ([GPLv2](https://github.com/jonpas/TheseusServices/blob/master/LICENSE)) only.
