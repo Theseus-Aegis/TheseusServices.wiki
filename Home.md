@@ -1,7 +1,6 @@
 Welcome to the Theseus Services wiki!
 
 Texture PSD files accessible [here](http://arma.theseus-aegis.com/resources/TheseusServices).
-Login:
 - User: `tacs_sources`
 - Password: `sourc3stacs`
 
