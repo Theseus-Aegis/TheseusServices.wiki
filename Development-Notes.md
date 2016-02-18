@@ -1,4 +1,6 @@
-[Release Build](tools/make.py) command line:
+Notes for building Theseus Services and other tools usage.
+
+[Release Build](../blob/master/tools/make.py) command line:
 ```
 make.py force checkexternal release MAJOR.MINOR.PATCH
 ```
