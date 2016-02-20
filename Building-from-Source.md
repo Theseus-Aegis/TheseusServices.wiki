@@ -1,5 +1,3 @@
-_Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/setting-up-the-development-environment.html)._
-
 ### 1. Requirements
 
 - Arma 3
@@ -28,3 +26,5 @@ To run Arma 3 with file patching add the `-filePatching` startup parameter.
 Files must exist in the built PBOs for file patching to work. If you create a new file you must rebuild the PBO or Arma will not find it in your file paths.
 
 Configs are not patched during run time, only at load time. You do not have have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the diagnostic exe. That includes `diag_mergeConfig` which takes a full system path (as in `p:\x\tacs\addons\my_module\config.cpp`) and allows you to selectivly reload config files.
+
+_Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/setting-up-the-development-environment.html)._
