@@ -1,5 +1,3 @@
-_Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/coding-guidelines.html)._
-
 ### 1. Files & Config
 
 #### 1.1. Header Files
@@ -163,3 +161,5 @@ commeeeeeent */
 ```
 //// Comment
 ```
+
+_Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/coding-guidelines.html)._
