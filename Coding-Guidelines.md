@@ -33,6 +33,7 @@ All texture files should be placed in the `data` folder inside the component fol
 
 All UI picture files should be placed in the `UI` folder inside the component folder, have the same or at least similar name to the class name, be suffixed with `_ca` and be in `.paa` format.
 
+
 ### 2. Macros
 
 #### 2.1. Project Naming
