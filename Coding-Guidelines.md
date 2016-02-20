@@ -25,13 +25,14 @@ All text that will be displayed to a user shall be defined in a `stingtable.xml`
 - There will not be any empty stringtable language values.
 - All stringtables will follow the format as specified by Tabler (reference [Translation Guide](./Translation-Guide)).
 
-#### 1.4. Textures
+#### 1.4. Textures & UI Pictures
 
-All texture files should be placed in the `data` folder inside the component folder, have the same or at least similar name to the class name, be suffixed with `_co` and be in `.paa` format.
+All texture files should be placed in the `data` folder inside the component folder, have the same or at least similar name to the class name and be in `.paa` format.
 
-#### 1.5. UI Pictures
+All UI picture files should be placed in the `UI` folder inside the component folder, have the same or at least similar name to the class name and be in `.paa` format.
 
-All UI picture files should be placed in the `UI` folder inside the component folder, have the same or at least similar name to the class name, be suffixed with `_ca` and be in `.paa` format.
+- Files without alpha channel shall be suffixed with `_co`.
+- Files with alpha channel shall be suffixed with `_ca`.
 
 
 ### 2. Macros
