@@ -1,7 +1,7 @@
 - Create a [GitHub account](http://github.com) if you don't have one yet
 - Open the [Theseus Services repository](https://github.com/Theseus-Aegis/TheseusServices)
 - Press the Fork button in the top right corner
-- You are redirected to your personal fork, a version that is hosted on your GitHub account (named `yourUsername/TheseusServices`)
+- You are redirected to your personal fork, a version that is hosted on your GitHub account (named `<your-username>/TheseusServices`)
 - Clone that fork to your PC (there are many tools and tutorials on how to do this, e.g. [GitHub for Windows](https://desktop.github.com))
 - Download [tabler](https://github.com/bux578/tabler/releases) and extract it somewhere
 - Open the `tabler.exe` and in the menu click "File" -> "Open language files"
