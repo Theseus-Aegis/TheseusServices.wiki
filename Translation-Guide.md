@@ -1,6 +1,3 @@
-_Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/how-to-translate-ace3.html)._
-
-### 1. Procedure
 - Create a [GitHub account](http://github.com) if you don't have one yet
 - Open the [Theseus Services repository](https://github.com/Theseus-Aegis/TheseusServices)
 - Press the Fork button in the top right corner
@@ -16,3 +13,5 @@ _Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/how-t
 - Create a Pull Request for your changes
 
 The last three steps require some Git knowledge, but there are a lot of tutorials out there, e.g. [Contributing to Projects with GitHub Desktop](https://help.github.com/desktop/guides/contributing)
+
+_Adapted from the [ACE3 documentation](http://ace3mod.com/wiki/development/how-to-translate-ace3.html)._
