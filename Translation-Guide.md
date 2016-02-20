@@ -4,7 +4,7 @@
 - You are redirected to your personal fork, a version that is hosted on your GitHub account (named `yourUsername/TheseusServices`)
 - Clone that fork to your PC (there are many tools and tutorials on how to do this, e.g. [GitHub for Windows](https://desktop.github.com))
 - Download [tabler](https://github.com/bux578/tabler/releases) and extract it somewhere
-- Open the `tabler.ex`e and in the menu click "File" -> "Open language files"
+- Open the `tabler.exe` and in the menu click "File" -> "Open language files"
 - Point tabler to the cloned Theseus Services directory
 - Start translating
 - When done go to the menu and click "File" -> "Save language files”
