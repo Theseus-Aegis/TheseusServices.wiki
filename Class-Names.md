@@ -337,7 +337,6 @@ Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_F`
 Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
 
-
-**Legend:**
-Object - Standard object
+**Legend:**  
+Object - Standard object  
 Item - Ground item, placeable in Editor/Zeus
