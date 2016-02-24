@@ -1,4 +1,4 @@
-_Generated on: 2016/02/22_
+_Generated on: 2016/02/24_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -206,26 +206,26 @@ Object | `tacs_Unit_TShirt_JP_BS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_BS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_LS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_WS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_I_Bodyguard` | / | `tacs_Unit_Polo_CP_LS_TP_OB`
-Object | `tacs_Unit_B_Bodyguard` | / | `tacs_Unit_I_Bodyguard`
-Object | `tacs_Unit_I_Contractor` | / | `tacs_Unit_Polo_TP_LS_TP_TB`
-Object | `tacs_Unit_B_Contractor` | / | `tacs_Unit_I_Contractor`
-Object | `tacs_Unit_I_Contractor_GL` | / | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_Contractor_GL` | / | `tacs_Unit_I_Contractor_GL`
-Object | `tacs_Unit_I_Engineer` | / | `tacs_Unit_Polo_TP_LS_TP_TB`
-Object | `tacs_Unit_B_Engineer` | / | `tacs_Unit_I_Engineer`
-Object | `tacs_Unit_I_Medic` | / | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_Medic` | / | `tacs_Unit_I_Medic`
-Object | `tacs_Unit_I_Specialist` | / | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_Specialist` | / | `tacs_Unit_I_Specialist`
-Object | `tacs_Unit_I_TeamLeader` | / | `tacs_Unit_TShirt_JP_GS_LP_BB`
-Object | `tacs_Unit_B_TeamLeader` | / | `tacs_Unit_I_TeamLeader`
-Object | `tacs_Unit_I_Marksman` | / | `tacs_Unit_TShirt_JP_GS_LP_BB`
-Object | `tacs_Unit_B_Marksman` | / | `tacs_Unit_I_Marksman`
-Object | `tacs_Unit_I_PilotHeli` | / | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_PilotHeli` | / | `tacs_Unit_I_PilotHeli`
-Object | `tacs_Unit_I_VIP` | / | `Civilian_F`
-Object | `tacs_Unit_B_VIP` | / | `tacs_Unit_I_VIP`
+Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_CP_LS_TP_OB`
+Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
+Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Polo_TP_LS_TP_TB`
+Object | `tacs_Unit_B_Contractor` | Contractor | `tacs_Unit_I_Contractor`
+Object | `tacs_Unit_I_Contractor_GL` | Contractor (GL) | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_B_Contractor_GL` | Contractor (GL) | `tacs_Unit_I_Contractor_GL`
+Object | `tacs_Unit_I_Engineer` | Engineer | `tacs_Unit_Polo_TP_LS_TP_TB`
+Object | `tacs_Unit_B_Engineer` | Engineer | `tacs_Unit_I_Engineer`
+Object | `tacs_Unit_I_Medic` | Medic | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_B_Medic` | Medic | `tacs_Unit_I_Medic`
+Object | `tacs_Unit_I_Specialist` | Specialist (LMG) | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_B_Specialist` | Specialist (LMG) | `tacs_Unit_I_Specialist`
+Object | `tacs_Unit_I_TeamLeader` | Team Leader | `tacs_Unit_TShirt_JP_GS_LP_BB`
+Object | `tacs_Unit_B_TeamLeader` | Team Leader | `tacs_Unit_I_TeamLeader`
+Object | `tacs_Unit_I_Marksman` | Marksman | `tacs_Unit_TShirt_JP_GS_LP_BB`
+Object | `tacs_Unit_B_Marksman` | Marksman | `tacs_Unit_I_Marksman`
+Object | `tacs_Unit_I_PilotHeli` | Helicopter Pilot | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
+Object | `tacs_Unit_I_VIP` | VIP | `Civilian_F`
+Object | `tacs_Unit_B_VIP` | VIP | `tacs_Unit_I_VIP`
 Object | `tacs_Underwear_BlackLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_WhiteLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_BlueLogo` | / | `U_BasicBody`
@@ -308,12 +308,12 @@ Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt & Jeans (Black Shirt & Tan 
 Object | `tacs_Uniform_TShirt_JP_LS_TP_BB` | T-Shirt & Jeans (Blue Shirt & Tan Pants & Black Boots) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt & Jeans (White Shirt & Blue Pants & Black Boots) | `tacs_Uniform_Base`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
-Object | `tacs_Heli_I_MH6_Blue` | / | `B_Heli_Light_01_F`
-Object | `tacs_Heli_B_MH6_Blue` | / | `tacs_Heli_I_MH6_Blue`
-Object | `tacs_Offroad_I_Black` | / | `Offroad_01_unarmed_base_F`
-Object | `tacs_Offroad_B_Black` | / | `tacs_Offroad_I_Black`
-Object | `tacs_Offroad_I_Armed_Black` | / | `Offroad_01_armed_base_F`
-Object | `tacs_Offroad_B_Armed_Black` | / | `tacs_Offroad_I_Armed_Black`
+Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
+Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
+Object | `tacs_Offroad_I_Black` | Offroad (Black) | `Offroad_01_unarmed_base_F`
+Object | `tacs_Offroad_B_Black` | Offroad (Black) | `tacs_Offroad_I_Black`
+Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `Offroad_01_armed_base_F`
+Object | `tacs_Offroad_B_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_I_Armed_Black`
 Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
