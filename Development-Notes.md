@@ -7,5 +7,5 @@ make.py force checkexternal release MAJOR.MINOR.PATCH
 
 [GitHub Changelog Generator](https://github.com/skywinder/github-changelog-generator) command line:
 ```
-github_changelog_generator --user Theseus-Aegis --project theseus-services --token <insert_token> --date-format %Y-%m-%d --bugs-label "**Fixed Bugs:**" --enhancement-label "**Implemented Features & Enhancements:**" --header-label "# Changelog" --pr-label "**Merged Pull Requests**" --no-issues-wo-labels --no-pr-wo-labels --no-unreleased --exclude-labels duplicate,question,invalid,wontfix,tools --bug-labels bug,"critical bug" --enhancement-labels enhancement,"feature request"
+github_changelog_generator --user Theseus-Aegis --project TheseusServices --token <token> --no-issues --no-pr-wo-labels --unreleased-only --exclude-labels duplicate,question,invalid,wontfix,tools,translation --bug-labels bug,"critical bug" --enhancement-labels enhancement,"feature request" --no-compare-link
 ```
