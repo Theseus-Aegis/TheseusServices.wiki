@@ -3,7 +3,7 @@
 - Arma 3
 - Arma 3 Tools (available on Steam)
 - P-drive
-- Run Arma 3 and Arma 3 Tools directly from steam once to install registry entries (and again after every update)
+- Run Arma 3 and Arma 3 Tools directly from Steam once to install registry entries (and again after every update)
 - [Python 3.x](https://www.python.org/)
 - [Mikero Tools](https://dev.withsix.com/projects/mikero-pbodll/files): DePbo, DeOgg, Rapify, MakePbo, PboProject
 - Python, Mikero Tools and Git in PATH environment variable
