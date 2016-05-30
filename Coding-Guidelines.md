@@ -8,11 +8,11 @@ Config files will be split up into different header files, each with the name of
 
 *Example:*
 ```
-//`config.cpp`
+// config.cpp
 #include "CfgVehicles.hpp"
 ```
 ```
-//`CfgVehicles.hpp`
+// CfgVehicles.hpp
 class CfgVehicles {
     // Content
 };
