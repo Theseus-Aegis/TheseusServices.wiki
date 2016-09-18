@@ -12,5 +12,5 @@ github_changelog_generator --user Theseus-Aegis --project TheseusServices --toke
 
 [ImageMagick](http://www.imagemagick.org) [Eden Editor Asset Previews](https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews) batch conversion:
 ```
-magick convert -resize 455x256 *.png -set filename:fname %t_tn +adjoin %[filename:fname].jpg
+magick convert -resize 455x256 *.png -set filename:fname %t +adjoin %[filename:fname].jpg
 ```
