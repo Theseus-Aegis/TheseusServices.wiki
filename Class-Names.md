@@ -1,4 +1,4 @@
-_Generated on: 2016/03/16_
+_Generated on: 2016/11/30_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -308,6 +308,26 @@ Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black Shirt, Tan Pa
 Object | `tacs_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
+Object | `tacs_MELB_I_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `MELB_AH6M_H`
+Object | `tacs_MELB_B_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_H_Theseus_Black`
+Object | `tacs_MELB_I_AH6M_L_Theseus_Black` | AH-6M-L Little Bird (Theseus Black) | `MELB_AH6M_L`
+Object | `tacs_MELB_B_AH6M_L_Theseus_Black` | AH-6M-L Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_L_Theseus_Black`
+Object | `tacs_MELB_I_AH6M_M_Theseus_Black` | AH-6M-M Little Bird (Theseus Black) | `MELB_AH6M_M`
+Object | `tacs_MELB_B_AH6M_M_Theseus_Black` | AH-6M-M Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_M_Theseus_Black`
+Object | `tacs_MELB_I_H6M_Theseus_Black` | OH-6M (Theseus Black) | `MELB_H6M`
+Object | `tacs_MELB_B_H6M_Theseus_Black` | OH-6M (Theseus Black) | `tacs_MELB_I_H6M_Theseus_Black`
+Object | `tacs_MELB_I_MH6M_Theseus_Black` | MH-6M Little Bird (Theseus Black) | `MELB_MH6M`
+Object | `tacs_MELB_B_MH6M_Theseus_Black` | MH-6M Little Bird (Theseus Black) | `tacs_MELB_I_MH6M_Theseus_Black`
+Object | `tacs_MELB_I_AH6M_H_Black` | AH-6M-H Little Bird (Black) | `MELB_AH6M_H`
+Object | `tacs_MELB_B_AH6M_H_Black` | AH-6M-H Little Bird (Black) | `tacs_MELB_I_AH6M_H_Black`
+Object | `tacs_MELB_I_AH6M_L_Black` | AH-6M-L Little Bird (Black) | `MELB_AH6M_L`
+Object | `tacs_MELB_B_AH6M_L_Black` | AH-6M-L Little Bird (Black) | `tacs_MELB_I_AH6M_L_Black`
+Object | `tacs_MELB_I_AH6M_M_Black` | AH-6M-M Little Bird (Black) | `MELB_AH6M_M`
+Object | `tacs_MELB_B_AH6M_M_Black` | AH-6M-M Little Bird (Black) | `tacs_MELB_I_AH6M_M_Black`
+Object | `tacs_MELB_I_H6M_Black` | OH-6M (Black) | `MELB_H6M`
+Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
+Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
+Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
 Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
 Object | `tacs_Offroad_I_Black` | Offroad (Black) | `Offroad_01_unarmed_base_F`
@@ -337,7 +357,7 @@ Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_F`
 Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
 
-_Total: 334_
+_Total: 354_
 
 **Legend:**  
 Object - Standard object  
