@@ -121,6 +121,7 @@ Item | `tacs_Item_Uniform_Polo_TP_WS_TP_TB` | Tactical Clothes (White, Tan, Tan)
 Item | `tacs_Item_Uniform_Polo_TP_WS_TP_TB_NoLogo` | Tactical Clothes (White, Tan, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_TP_WS_LP_BB` | Tactical Clothes (White, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_TP_WS_LP_BB_NoLogo` | Tactical Clothes (White, Blue, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_WS_GP_BB` | Tactical Clothes (White, Green, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_TP_WS_GP_BB_NoLogo` | Tactical Clothes (White, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes (Plaid Blue, Tan, Brown) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes (Plaid Red, Blue, Black) | `Item_Base_F`
@@ -404,7 +405,7 @@ Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 
-_Total: 401_
+_Total: 402_
 
 **Legend:**  
 Object - Standard object  
