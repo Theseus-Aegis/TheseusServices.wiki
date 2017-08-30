@@ -41,82 +41,82 @@ Object | `tacs_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `H_Boonie
 Object | `tacs_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `H_Booniehat_khk`
 Object | `tacs_Hat_Boonie_UCP` | Boonie Hat (UCP) | `H_Booniehat_khk`
 Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
-Item | `tacs_Item_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long Sleeves (Black Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long Sleeves (Black Shirt, Green Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_BS_TP_BB` | Combat Uniform Long Sleeves (Black Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_BS_TP_TB` | Combat Uniform Long Sleeves (Black Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_GS_BP_BB` | Combat Uniform Long Sleeves (Green Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_GS_TP_BB` | Combat Uniform Long Sleeves (Green Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_BS_DGP_BB` | Combat Uniform Long Sleeves (Black Shirt, Digital Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_TS_BP_BB` | Combat Uniform Long Sleeves (Tan Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long Sleeves (Tan Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long Sleeves (Tan Shirt, Green Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long Sleeves (Checked Dark Blue Shirt, Green Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long Sleeves (Checked Light Blue Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long Sleeves (Checked Light Red Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_LS_CPS_BP_BB` | Combat Uniform Long Sleeves (Checked Purple Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_BS_GP_BB` | Combat Uniform Rolled Sleeves (Black Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_BS_GP_TB` | Combat Uniform Rolled Sleeves (Black Shirt, Green Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_BS_TP_BB` | Combat Uniform Rolled Sleeves (Black Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_BS_TP_TB` | Combat Uniform Rolled Sleeves (Black Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_GS_BP_BB` | Combat Uniform Rolled Sleeves (Green Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_GS_TP_BB` | Combat Uniform Rolled Sleeves (Green Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_BS_DGP_BB` | Combat Uniform Rolled Sleeves (Green Shirt, Digital Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_TS_BP_BB` | Combat Uniform Rolled Sleeves (Tan Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_TS_GP_BB` | Combat Uniform Rolled Sleeves (Tan Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_TS_GP_TB` | Combat Uniform Rolled Sleeves (Tan Shirt, Green Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_CDBS_GP_TB` | Combat Uniform Rolled Sleeves (Checked Dark Blue Shirt, Green Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_CLBS_GP_BB` | Combat Uniform Rolled Sleeves (Checked Light Blue Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_CLRS_TP_BB` | Combat Uniform Rolled Sleeves (Checked Light Red Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Combat_RS_CPS_BP_BB` | Combat Uniform Rolled Sleeves (Checked Purple Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_BS_BP_BB` | Combat Garment Long Sleeves (Black Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_BS_GP_BB` | Combat Garment Long Sleeves (Black Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_OS_EP_TB` | Combat Garment Long Sleeves (Brown Shirt, Grey Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_GS_GP_BB` | Combat Garment Long Sleeves (Green Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_GS_BP_BB` | Combat Garment Long Sleeves (Green Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_GS_EP_TB` | Combat Garment Long Sleeves (Green Shirt, Grey Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_ES_EP_TB` | Combat Garment Long Sleeves (Grey Shirt, Grey Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_ES_BP_BB` | Combat Garment Long Sleeves (Grey Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_ES_GP_BB` | Combat Garment Long Sleeves (Grey Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_TS_TP_TB` | Combat Garment Long Sleeves (Tan Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_GS_TP_TB` | Combat Garment Long Sleeves (Green Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_TS_GP_BB` | Combat Garment Long Sleeves (Tan Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_OS_TP_TB` | Combat Garment Long Sleeves (Brown Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_LS_TS_BP_BB` | Combat Garment Long Sleeves (Tan Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_BS_BP_BB` | Combat Garment Rolled Sleeves (Black Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_BS_GP_BB` | Combat Garment Rolled Sleeves (Black Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_OS_EP_TB` | Combat Garment Rolled Sleeves (Brown Shirt, Grey Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_GS_GP_BB` | Combat Garment Rolled Sleeves (Green Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_GS_BP_BB` | Combat Garment Rolled Sleeves (Green Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_GS_EP_TB` | Combat Garment Rolled Sleeves (Green Shirt, Grey Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_ES_EP_TB` | Combat Garment Rolled Sleeves (Grey Shirt, Grey Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_ES_BP_BB` | Combat Garment Rolled Sleeves (Grey Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_ES_GP_BB` | Combat Garment Rolled Sleeves (Grey Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_TS_TP_TB` | Combat Garment Rolled Sleeves (Tan Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_GS_TP_TB` | Combat Garment Rolled Sleeves (Green Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_TS_GP_BB` | Combat Garment Rolled Sleeves (Tan Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_OS_TP_TB` | Combat Garment Rolled Sleeves (Brown Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Garment_RS_TS_BP_BB` | Combat Garment Rolled Sleeves (Tan Shirt, Black Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_LS_TP_TB` | Tactical Clothes (Blue Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_TS_GP_BB` | Tactical Clothes (Tan Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_BS_TP_TB` | Tactical Clothes (Black Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_BS_LP_BB` | Tactical Clothes (Black Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_LS_GP_BB` | Tactical Clothes (Blue Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_OS_TP_BB` | Tactical Clothes (Brown Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_OS_LP_BB` | Tactical Clothes (Brown Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_GS_TP_TB` | Tactical Clothes (Green Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_WS_TP_TB` | Tactical Clothes (White Shirt, Tan Pants, Tan Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_WS_LP_BB` | Tactical Clothes (White Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_TP_WS_GP_BB` | Tactical Clothes (White Shirt, Green Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes Cords (Blue Shirt, Tan Pants, Brown Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes Cords (Red Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_Polo_CP_BS_TP_BB` | Tactical Clothes Cords (Black Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_GS_TP_BB` | T-Shirt, Jeans (Green Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black Shirt, Tan Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue Shirt, Blue Pants, Black Boots) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White Shirt, Blue Pants, Black Boots) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_BS_TP_BB` | Combat Uniform Long (Black, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_BS_TP_TB` | Combat Uniform Long (Black, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_GS_BP_BB` | Combat Uniform Long (Green, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_GS_TP_BB` | Combat Uniform Long (Green, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_BS_DGP_BB` | Combat Uniform Long (Black, Digital Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_TS_BP_BB` | Combat Uniform Long (Tan, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long (Tan, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long (Tan, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long (Plaid Dark Blue, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long (Plaid Light Blue, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long (Plaid Light Red, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CPS_BP_BB` | Combat Uniform Long (Plaid Purple, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_BS_GP_BB` | Combat Uniform Rolled (Black, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_BS_GP_TB` | Combat Uniform Rolled (Black, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_BS_TP_BB` | Combat Uniform Rolled (Black, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_BS_TP_TB` | Combat Uniform Rolled (Black, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_GS_BP_BB` | Combat Uniform Rolled (Green, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_GS_TP_BB` | Combat Uniform Rolled (Green, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_BS_DGP_BB` | Combat Uniform Rolled (Green, Digital Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_TS_BP_BB` | Combat Uniform Rolled (Tan, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_TS_GP_BB` | Combat Uniform Rolled (Tan, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_TS_GP_TB` | Combat Uniform Rolled (Tan, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CDBS_GP_TB` | Combat Uniform Rolled (Plaid Dark Blue, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CLBS_GP_BB` | Combat Uniform Rolled (Plaid Light Blue, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CLRS_TP_BB` | Combat Uniform Rolled (Plaid Light Red, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CPS_BP_BB` | Combat Uniform Rolled (Plaid Purple, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_BS_BP_BB` | Combat Garment Long (Black, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_BS_GP_BB` | Combat Garment Long (Black, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_OS_EP_TB` | Combat Garment Long (Brown, Grey, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_GS_GP_BB` | Combat Garment Long (Green, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_GS_BP_BB` | Combat Garment Long (Green, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_GS_EP_TB` | Combat Garment Long (Green, Grey, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_ES_EP_TB` | Combat Garment Long (Grey, Grey, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_ES_BP_BB` | Combat Garment Long (Grey, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_ES_GP_BB` | Combat Garment Long (Grey, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_TS_TP_TB` | Combat Garment Long (Tan, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_GS_TP_TB` | Combat Garment Long (Green, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_TS_GP_BB` | Combat Garment Long (Tan, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_OS_TP_TB` | Combat Garment Long (Brown, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_LS_TS_BP_BB` | Combat Garment Long (Tan, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_BS_BP_BB` | Combat Garment Rolled (Black, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_BS_GP_BB` | Combat Garment Rolled (Black, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_OS_EP_TB` | Combat Garment Rolled (Brown, Grey, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_GS_GP_BB` | Combat Garment Rolled (Green, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_GS_BP_BB` | Combat Garment Rolled (Green, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_GS_EP_TB` | Combat Garment Rolled (Green, Grey, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_ES_EP_TB` | Combat Garment Rolled (Grey, Grey, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_ES_BP_BB` | Combat Garment Rolled (Grey, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_ES_GP_BB` | Combat Garment Rolled (Grey, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_TS_TP_TB` | Combat Garment Rolled (Tan, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_GS_TP_TB` | Combat Garment Rolled (Green, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_TS_GP_BB` | Combat Garment Rolled (Tan, Green, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_OS_TP_TB` | Combat Garment Rolled (Brown, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Garment_RS_TS_BP_BB` | Combat Garment Rolled (Tan, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_LS_TP_TB` | Tactical Clothes (Blue, Tan, Tan) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_TS_GP_BB` | Tactical Clothes (Tan, Green, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_BS_TP_TB` | Tactical Clothes (Black, Tan, Tan) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_BS_LP_BB` | Tactical Clothes (Black, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_LS_GP_BB` | Tactical Clothes (Blue, Green, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_OS_TP_BB` | Tactical Clothes (Brown, Tan, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_OS_LP_BB` | Tactical Clothes (Brown, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_GS_TP_TB` | Tactical Clothes (Green, Tan, Tan) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_WS_TP_TB` | Tactical Clothes (White, Tan, Tan) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_WS_LP_BB` | Tactical Clothes (White, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_TP_WS_GP_BB` | Tactical Clothes (White, Green, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes (Plaid Blue, Tan, Brown) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes (Plaid Red, Blue, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Polo_CP_BS_TP_BB` | Tactical Clothes (Black, Tan, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_GS_TP_BB` | T-Shirt, Jeans (Green, Tan, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, Tan, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Suit_VIP` | VIP Suit | `Item_Base_F`
 Object | `tacs_Unit_Underwear_BlackLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Underwear_WhiteLogo` | / | `B_Soldier_base_F`
@@ -231,82 +231,82 @@ Object | `tacs_Underwear_WhiteLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_BlueLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_GreenLogo` | / | `U_BasicBody`
 Object | `tacs_Uniform_Base` | / | `Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long Sleeves (Black Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long Sleeves (Black Shirt, Green Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_BS_TP_BB` | Combat Uniform Long Sleeves (Black Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_BS_TP_TB` | Combat Uniform Long Sleeves (Black Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_GS_BP_BB` | Combat Uniform Long Sleeves (Green Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_GS_TP_BB` | Combat Uniform Long Sleeves (Green Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_BS_DGP_BB` | Combat Uniform Long Sleeves (Black Shirt, Digital Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_TS_BP_BB` | Combat Uniform Long Sleeves (Tan Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long Sleeves (Tan Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long Sleeves (Tan Shirt, Green Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long Sleeves (Checked Dark Blue Shirt, Green Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long Sleeves (Checked Light Blue Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long Sleeves (Checked Light Red Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_LS_CPS_BP_BB` | Combat Uniform Long Sleeves (Checked Purple Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_BS_GP_BB` | Combat Uniform Rolled Sleeves (Black Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_BS_GP_TB` | Combat Uniform Rolled Sleeves (Black Shirt, Green Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_BS_TP_BB` | Combat Uniform Rolled Sleeves (Black Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_BS_TP_TB` | Combat Uniform Rolled Sleeves (Black Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_GS_BP_BB` | Combat Uniform Rolled Sleeves (Green Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_GS_TP_BB` | Combat Uniform Rolled Sleeves (Green Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_BS_DGP_BB` | Combat Uniform Rolled Sleeves (Green Shirt, Digital Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_TS_BP_BB` | Combat Uniform Rolled Sleeves (Tan Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_TS_GP_BB` | Combat Uniform Rolled Sleeves (Tan Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_TS_GP_TB` | Combat Uniform Rolled Sleeves (Tan Shirt, Green Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_CDBS_GP_TB` | Combat Uniform Rolled Sleeves (Checked Dark Blue Shirt, Green Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_CLBS_GP_BB` | Combat Uniform Rolled Sleeves (Checked Light Blue Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_CLRS_TP_BB` | Combat Uniform Rolled Sleeves (Checked Light Red Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Combat_RS_CPS_BP_BB` | Combat Uniform Rolled Sleeves (Checked Purple Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_BS_BP_BB` | Combat Garment Long Sleeves (Black Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_BS_GP_BB` | Combat Garment Long Sleeves (Black Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_OS_EP_TB` | Combat Garment Long Sleeves (Brown Shirt, Grey Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_GS_GP_BB` | Combat Garment Long Sleeves (Green Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_GS_BP_BB` | Combat Garment Long Sleeves (Green Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_GS_EP_TB` | Combat Garment Long Sleeves (Green Shirt, Grey Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_ES_EP_TB` | Combat Garment Long Sleeves (Grey Shirt, Grey Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_ES_BP_BB` | Combat Garment Long Sleeves (Grey Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_ES_GP_BB` | Combat Garment Long Sleeves (Grey Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_TS_TP_TB` | Combat Garment Long Sleeves (Tan Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_GS_TP_TB` | Combat Garment Long Sleeves (Green Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_TS_GP_BB` | Combat Garment Long Sleeves (Tan Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_OS_TP_TB` | Combat Garment Long Sleeves (Brown Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_LS_TS_BP_BB` | Combat Garment Long Sleeves (Tan Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_BS_BP_BB` | Combat Garment Rolled Sleeves (Black Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_BS_GP_BB` | Combat Garment Rolled Sleeves (Black Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_OS_EP_TB` | Combat Garment Rolled Sleeves (Brown Shirt, Grey Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_GS_GP_BB` | Combat Garment Rolled Sleeves (Green Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_GS_BP_BB` | Combat Garment Rolled Sleeves (Green Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_GS_EP_TB` | Combat Garment Rolled Sleeves (Green Shirt, Grey Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_ES_EP_TB` | Combat Garment Rolled Sleeves (Grey Shirt, Grey Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_ES_BP_BB` | Combat Garment Rolled Sleeves (Grey Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_ES_GP_BB` | Combat Garment Rolled Sleeves (Grey Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_TS_TP_TB` | Combat Garment Rolled Sleeves (Tan Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_GS_TP_TB` | Combat Garment Rolled Sleeves (Green Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_TS_GP_BB` | Combat Garment Rolled Sleeves (Tan Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_OS_TP_TB` | Combat Garment Rolled Sleeves (Brown Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Garment_RS_TS_BP_BB` | Combat Garment Rolled Sleeves (Tan Shirt, Black Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_LS_TP_TB` | Tactical Clothes (Blue Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_TS_GP_BB` | Tactical Clothes (Tan Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_BS_TP_TB` | Tactical Clothes (Black Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_BS_LP_BB` | Tactical Clothes (Black Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_LS_GP_BB` | Tactical Clothes (Blue Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_OS_TP_BB` | Tactical Clothes (Brown Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_OS_LP_BB` | Tactical Clothes (Brown Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_GS_TP_TB` | Tactical Clothes (Green Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_WS_TP_TB` | Tactical Clothes (White Shirt, Tan Pants, Tan Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_WS_LP_BB` | Tactical Clothes (White Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_TP_WS_GP_BB` | Tactical Clothes (White Shirt, Green Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes Cords (Blue Shirt, Tan Pants, Brown Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes Cords (Red Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_Polo_CP_BS_TP_BB` | Tactical Clothes Cords (Black Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_GS_TP_BB` | T-Shirt, Jeans (Green Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black Shirt, Tan Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White Shirt, Blue Pants, Black Boots) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_BS_TP_BB` | Combat Uniform Long (Black, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_BS_TP_TB` | Combat Uniform Long (Black, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_GS_BP_BB` | Combat Uniform Long (Green, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_GS_TP_BB` | Combat Uniform Long (Green, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_BS_DGP_BB` | Combat Uniform Long (Black, Digital Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_TS_BP_BB` | Combat Uniform Long (Tan, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long (Tan, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long (Tan, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long (Plaid Dark Blue, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long (Plaid Light Blue, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long (Plaid Light Red, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CPS_BP_BB` | Combat Uniform Long (Plaid Purple, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_BS_GP_BB` | Combat Uniform Rolled (Black, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_BS_GP_TB` | Combat Uniform Rolled (Black, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_BS_TP_BB` | Combat Uniform Rolled (Black, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_BS_TP_TB` | Combat Uniform Rolled (Black, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_GS_BP_BB` | Combat Uniform Rolled (Green, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_GS_TP_BB` | Combat Uniform Rolled (Green, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_BS_DGP_BB` | Combat Uniform Rolled (Green, Digital Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_TS_BP_BB` | Combat Uniform Rolled (Tan, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_TS_GP_BB` | Combat Uniform Rolled (Tan, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_TS_GP_TB` | Combat Uniform Rolled (Tan, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CDBS_GP_TB` | Combat Uniform Rolled (Plaid Dark Blue, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CLBS_GP_BB` | Combat Uniform Rolled (Plaid Light Blue, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CLRS_TP_BB` | Combat Uniform Rolled (Plaid Light Red, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CPS_BP_BB` | Combat Uniform Rolled (Plaid Purple, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_BS_BP_BB` | Combat Garment Long (Black, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_BS_GP_BB` | Combat Garment Long (Black, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_OS_EP_TB` | Combat Garment Long (Brown, Grey, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_GS_GP_BB` | Combat Garment Long (Green, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_GS_BP_BB` | Combat Garment Long (Green, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_GS_EP_TB` | Combat Garment Long (Green, Grey, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_ES_EP_TB` | Combat Garment Long (Grey, Grey, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_ES_BP_BB` | Combat Garment Long (Grey, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_ES_GP_BB` | Combat Garment Long (Grey, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_TS_TP_TB` | Combat Garment Long (Tan, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_GS_TP_TB` | Combat Garment Long (Green, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_TS_GP_BB` | Combat Garment Long (Tan, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_OS_TP_TB` | Combat Garment Long (Brown, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_LS_TS_BP_BB` | Combat Garment Long (Tan, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_BS_BP_BB` | Combat Garment Rolled (Black, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_BS_GP_BB` | Combat Garment Rolled (Black, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_OS_EP_TB` | Combat Garment Rolled (Brown, Grey, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_GS_GP_BB` | Combat Garment Rolled (Green, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_GS_BP_BB` | Combat Garment Rolled (Green, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_GS_EP_TB` | Combat Garment Rolled (Green, Grey, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_ES_EP_TB` | Combat Garment Rolled (Grey, Grey, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_ES_BP_BB` | Combat Garment Rolled (Grey, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_ES_GP_BB` | Combat Garment Rolled (Grey, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_TS_TP_TB` | Combat Garment Rolled (Tan, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_GS_TP_TB` | Combat Garment Rolled (Green, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_TS_GP_BB` | Combat Garment Rolled (Tan, Green, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_OS_TP_TB` | Combat Garment Rolled (Brown, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Garment_RS_TS_BP_BB` | Combat Garment Rolled (Tan, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_LS_TP_TB` | Tactical Clothes (Blue, Tan, Tan) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_TS_GP_BB` | Tactical Clothes (Tan, Green, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_BS_TP_TB` | Tactical Clothes (Black, Tan, Tan) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_BS_LP_BB` | Tactical Clothes (Black, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_LS_GP_BB` | Tactical Clothes (Blue, Green, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_OS_TP_BB` | Tactical Clothes (Brown, Tan, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_OS_LP_BB` | Tactical Clothes (Brown, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_GS_TP_TB` | Tactical Clothes (Green, Tan, Tan) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_WS_TP_TB` | Tactical Clothes (White, Tan, Tan) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_WS_LP_BB` | Tactical Clothes (White, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_TP_WS_GP_BB` | Tactical Clothes (White, Green, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes (Plaid Blue, Tan, Brown) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes (Plaid Red, Blue, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Polo_CP_BS_TP_BB` | Tactical Clothes (Black, Tan, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_GS_TP_BB` | T-Shirt, Jeans (Green, Tan, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, Tan, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White, Blue, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
 Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
 Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
