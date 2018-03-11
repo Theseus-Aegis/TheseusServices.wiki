@@ -1,4 +1,4 @@
-_Generated on: 2018/01/12_
+_Generated on: 2018/03/11_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -384,6 +384,14 @@ Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
 Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_F`
 Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
+Object | `tacs_BWA3_I_Eagle_Fleck` | / | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Fleck` | / | `tacs_BWA3_I_Eagle_Fleck`
+Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | / | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Fleck` | / | `tacs_BWA3_I_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_I_Eagle_Tropen` | / | `BWA3_Eagle_Tropen`
+Object | `tacs_BWA3_B_Eagle_Tropen` | / | `tacs_BWA3_I_Eagle_Tropen`
+Object | `tacs_BWA3_I_Eagle_FLW100_Tropen` | / | `BWA3_Eagle_FLW100_Tropen`
+Object | `tacs_BWA3_B_Eagle_FLW100_Tropen` | / | `tacs_BWA3_I_Eagle_FLW100_Tropen`
 Object | `tacs_MELB_I_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `MELB_AH6M_H`
 Object | `tacs_MELB_B_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_H_Theseus_Black`
 Object | `tacs_MELB_I_AH6M_L_Theseus_Black` | AH-6M-L Little Bird (Theseus Black) | `MELB_AH6M_L`
@@ -405,7 +413,7 @@ Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 
-_Total: 402_
+_Total: 410_
 
 **Legend:**  
 Object - Standard object  
