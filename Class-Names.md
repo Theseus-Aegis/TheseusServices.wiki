@@ -1,4 +1,4 @@
-_Generated on: 2018/03/11_
+_Generated on: 2018/04/28_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -392,6 +392,18 @@ Object | `tacs_BWA3_I_Eagle_Tropen` | / | `BWA3_Eagle_Tropen`
 Object | `tacs_BWA3_B_Eagle_Tropen` | / | `tacs_BWA3_I_Eagle_Tropen`
 Object | `tacs_BWA3_I_Eagle_FLW100_Tropen` | / | `BWA3_Eagle_FLW100_Tropen`
 Object | `tacs_BWA3_B_Eagle_FLW100_Tropen` | / | `tacs_BWA3_I_Eagle_FLW100_Tropen`
+Object | `tacs_BWA3_I_Eagle_Black` | Eagle IV (Black) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Black` | Eagle IV (Black) | `tacs_BWA3_I_Eagle_Black`
+Object | `tacs_BWA3_I_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `tacs_BWA3_I_Eagle_FLW100_Black`
+Object | `tacs_BWA3_I_Eagle_Green` | Eagle IV (Green) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Green` | Eagle IV (Green) | `tacs_BWA3_I_Eagle_Green`
+Object | `tacs_BWA3_I_Eagle_FLW100_Green` | Eagle IV (FLW 100) (Green) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Green` | Eagle IV (FLW 100) (Green) | `tacs_BWA3_I_Eagle_FLW100_Green`
+Object | `tacs_BWA3_I_Eagle_Tan` | Eagle IV (Tan) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
+Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
 Object | `tacs_MELB_I_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `MELB_AH6M_H`
 Object | `tacs_MELB_B_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_H_Theseus_Black`
 Object | `tacs_MELB_I_AH6M_L_Theseus_Black` | AH-6M-L Little Bird (Theseus Black) | `MELB_AH6M_L`
@@ -413,7 +425,7 @@ Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 
-_Total: 410_
+_Total: 422_
 
 **Legend:**  
 Object - Standard object  
