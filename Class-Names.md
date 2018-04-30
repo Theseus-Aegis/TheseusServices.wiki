@@ -1,4 +1,4 @@
-_Generated on: 2018/04/28_
+_Generated on: 2018/04/30_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -424,8 +424,14 @@ Object | `tacs_MELB_I_H6M_Black` | OH-6M (Black) | `MELB_H6M`
 Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
+Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
+Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
+Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
+Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
+Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
+Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 422_
+_Total: 428_
 
 **Legend:**  
 Object - Standard object  
