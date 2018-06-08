@@ -1,4 +1,4 @@
-_Generated on: 2018/05/11_
+_Generated on: 2018/06/08_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -380,9 +380,13 @@ Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarr
 Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
 Item | `tacs_Item_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `Weapon_Base_F`
+Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
+Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
 Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
 Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_F`
 Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
+Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
+Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
 Object | `tacs_BWA3_I_Eagle_Fleck` | / | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Fleck` | / | `tacs_BWA3_I_Eagle_Fleck`
@@ -431,7 +435,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 428_
+_Total: 432_
 
 **Legend:**  
 Object - Standard object  
