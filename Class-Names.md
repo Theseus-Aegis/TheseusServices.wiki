@@ -174,7 +174,7 @@ Object | `tacs_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes (Plaid Blue, Tan, Br
 Object | `tacs_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes (Plaid Red, Blue, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Polo_CP_BS_TP_BB` | Tactical Clothes (Black, Tan, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Polo_CP_BS_TP_BB_NoLogo` | Tactical Clothes (Black, Tan, Black) | `tacs_Uniform_Base`
-Object | `tacs_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green, White, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green, Blue, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_GS_TP_BB` | T-Shirt, Jeans (Green, Tan, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black, Blue, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, White, Black) Logo | `tacs_Uniform_Base`
@@ -267,7 +267,7 @@ Item | `tacs_Item_Uniform_Polo_CP_LS_TP_OB` | Tactical Clothes (Plaid Blue, Tan,
 Item | `tacs_Item_Uniform_Polo_CP_RS_LP_BB` | Tactical Clothes (Plaid Red, Blue, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_CP_BS_TP_BB` | Tactical Clothes (Black, Tan, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_Polo_CP_BS_TP_BB_NoLogo` | Tactical Clothes (Black, Tan, Black) | `Item_Base_F`
-Item | `tacs_Item_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green, White, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_TShirt_JP_GS_LP_BB` | T-Shirt, Jeans (Green, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_TShirt_JP_GS_TP_BB` | T-Shirt, Jeans (Green, Tan, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, White, Black) Logo | `Item_Base_F`
