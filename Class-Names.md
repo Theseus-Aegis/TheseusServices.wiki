@@ -388,14 +388,14 @@ Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
-Object | `tacs_BWA3_I_Eagle_Fleck` | / | `BWA3_Eagle_Fleck`
-Object | `tacs_BWA3_B_Eagle_Fleck` | / | `tacs_BWA3_I_Eagle_Fleck`
-Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | / | `BWA3_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_B_Eagle_FLW100_Fleck` | / | `tacs_BWA3_I_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_I_Eagle_Tropen` | / | `BWA3_Eagle_Tropen`
-Object | `tacs_BWA3_B_Eagle_Tropen` | / | `tacs_BWA3_I_Eagle_Tropen`
-Object | `tacs_BWA3_I_Eagle_FLW100_Tropen` | / | `BWA3_Eagle_FLW100_Tropen`
-Object | `tacs_BWA3_B_Eagle_FLW100_Tropen` | / | `tacs_BWA3_I_Eagle_FLW100_Tropen`
+Object | `tacs_BWA3_I_Eagle_Fleck` | Eagle IV (Flecktarn) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Fleck` | Eagle IV (Flecktarn) | `tacs_BWA3_I_Eagle_Fleck`
+Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `tacs_BWA3_I_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_I_Eagle_Tropen` | Eagle IV (Tropentarn) | `BWA3_Eagle_Tropen`
+Object | `tacs_BWA3_B_Eagle_Tropen` | Eagle IV (Tropentarn) | `tacs_BWA3_I_Eagle_Tropen`
+Object | `tacs_BWA3_I_Eagle_FLW100_Tropen` | Eagle IV (FLW100) (Tropentarn) | `BWA3_Eagle_FLW100_Tropen`
+Object | `tacs_BWA3_B_Eagle_FLW100_Tropen` | Eagle IV (FLW100) (Tropentarn) | `tacs_BWA3_I_Eagle_FLW100_Tropen`
 Object | `tacs_BWA3_I_Eagle_Black` | Eagle IV (Black) | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Black` | Eagle IV (Black) | `tacs_BWA3_I_Eagle_Black`
 Object | `tacs_BWA3_I_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `BWA3_Eagle_FLW100_Fleck`
