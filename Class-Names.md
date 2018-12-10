@@ -49,6 +49,7 @@ Item | `tacs_Item_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `Headgea
 Item | `tacs_Item_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_UCP` | Boonie Hat (UCP) | `Headgear_Base_F`
+Item | `tacs_Item_Hat_Beret_BlackLogo` | Beret (Black) Logo | `Headgear_Base_F`
 Object | `tacs_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `H_Cap_headphones`
 Object | `tacs_Cap_BlackLogo` | Cap (Black) Logo | `H_Cap_red`
 Object | `tacs_Cap_TanLogo` | Cap (Tan) Logo | `H_Cap_red`
@@ -435,7 +436,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 432_
+_Total: 433_
 
 **Legend:**  
 Object - Standard object  
