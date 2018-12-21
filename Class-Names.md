@@ -1,4 +1,4 @@
-_Generated on: 2018/12/10_
+_Generated on: 2018/12/21_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
