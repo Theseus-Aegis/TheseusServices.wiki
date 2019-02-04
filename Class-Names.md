@@ -1,4 +1,4 @@
-_Generated on: 2019/01/05_
+_Generated on: 2019/02/04_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -8,6 +8,7 @@ Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
 Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
 Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
 Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
@@ -27,6 +28,7 @@ Item | `tacs_Item_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `Vest_Base_
 Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
 Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
 Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
 Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
@@ -35,6 +37,7 @@ Object | `tacs_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `V_PlateCarrie
 Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
@@ -44,6 +47,9 @@ Item | `tacs_Item_Cap_Earpiece_TanLogo` | Cap Earpiece (Tan) Logo | `Headgear_Ba
 Item | `tacs_Item_Cap_Backwards_BlackLogo` | Cap Backwards (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_Backwards_TanLogo` | Cap Backwards (Tan) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Ballistic_White` | Combat Helmet (White) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `Headgear_Base_F`
 Item | `tacs_Item_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `Headgear_Base_F`
@@ -58,6 +64,9 @@ Object | `tacs_Cap_Earpiece_TanLogo` | Cap Earpiece (Tan) Logo | `H_Cap_red`
 Object | `tacs_Cap_Backwards_BlackLogo` | Cap Backwards (Black) Logo | `H_Cap_red`
 Object | `tacs_Cap_Backwards_TanLogo` | Cap Backwards (Tan) Logo | `H_Cap_red`
 Object | `tacs_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `H_HelmetB`
+Object | `tacs_Helmet_Ballistic_White` | Combat Helmet (White) | `H_HelmetB`
+Object | `tacs_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `H_HelmetSpecB`
+Object | `tacs_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `H_HelmetSpecB`
 Object | `tacs_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `H_PilotHelmetHeli_B`
 Object | `tacs_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `H_Booniehat_khk`
 Object | `tacs_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `H_Booniehat_khk`
@@ -89,6 +98,7 @@ Object | `tacs_Underwear_WhiteLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_BlueLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_GreenLogo` | / | `U_BasicBody`
 Object | `tacs_Uniform_Base` | / | `Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_TP_BB` | Combat Uniform Long (Black, Tan, Black) | `tacs_Uniform_Base`
@@ -101,10 +111,12 @@ Object | `tacs_Uniform_Combat_LS_TS_BP_BB` | Combat Uniform Long (Tan, Black, Bl
 Object | `tacs_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long (Tan, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long (Tan, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_TS_TP_TB` | Combat Uniform Long (Tan, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_WS_WP_WB` | Combat Uniform Long (White, White, White) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long (Plaid Dark Blue, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long (Plaid Light Blue, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long (Plaid Light Red, Tan, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CPS_BP_BB` | Combat Uniform Long (Plaid Purple, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_BS_BP_BB` | Combat Uniform Rolled (Black, Black, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_BS_GP_BB` | Combat Uniform Rolled (Black, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_BS_GP_TB` | Combat Uniform Rolled (Black, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_BS_TP_BB` | Combat Uniform Rolled (Black, Tan, Black) | `tacs_Uniform_Base`
@@ -182,6 +194,7 @@ Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, White, Black
 Object | `tacs_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue, Blue, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White, Blue, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
+Item | `tacs_Item_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_TP_BB` | Combat Uniform Long (Black, Tan, Black) | `Item_Base_F`
@@ -198,6 +211,8 @@ Item | `tacs_Item_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long (Plaid Dar
 Item | `tacs_Item_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long (Plaid Light Blue, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long (Plaid Light Red, Tan, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_CPS_BP_BB` | Combat Uniform Long (Plaid Purple, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_WS_WP_WB` | Combat Uniform Long (White, White, White) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_BS_BP_BB` | Combat Uniform Rolled (Black, Black, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_BS_GP_BB` | Combat Uniform Rolled (Black, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_BS_GP_TB` | Combat Uniform Rolled (Black, Green, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_BS_TP_BB` | Combat Uniform Rolled (Black, Tan, Black) | `Item_Base_F`
@@ -280,6 +295,7 @@ Object | `tacs_Unit_Underwear_WhiteLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Underwear_BlueLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Underwear_GreenLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Combat_LS_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Combat_LS_BS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_BS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_BS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_BS_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
@@ -292,12 +308,14 @@ Object | `tacs_Unit_Combat_LS_TS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_TS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_TS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_TS_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_WS_WP_WB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_C_Base` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Combat_LS_CDBS_GP_TB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CLBS_GP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CLRS_TP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CPS_BP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_RS_Base` | / | `B_Soldier_03_f`
+Object | `tacs_Unit_Combat_RS_BS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_BS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_BS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_BS_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
@@ -436,7 +454,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 433_
+_Total: 451_
 
 **Legend:**  
 Object - Standard object  
