@@ -1,4 +1,4 @@
-_Generated on: 2019/02/04_
+_Generated on: 2019/02/22_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -11,6 +11,15 @@ Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo 
 Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
 Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Digital` | Kitbag Medic (Digital) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_MTP` | Kitbag Medic (MTP) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
 Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
 Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
@@ -454,7 +463,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 451_
+_Total: 460_
 
 **Legend:**  
 Object - Standard object  
