@@ -1,4 +1,4 @@
-_Generated on: 2019/06/07_
+_Generated on: 2019/06/18_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -121,6 +121,11 @@ Object | `tacs_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long (Tan, Green, Bl
 Object | `tacs_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long (Tan, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_TS_TP_TB` | Combat Uniform Long (Tan, Tan, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_WS_WP_WB` | Combat Uniform Long (White, White, White) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CBPS_BP_BB` | Combat Uniform Long (Buffalo Plaid, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CDES_TP_TB` | Combat Uniform Long (Plaid Dark Earth, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CDFS_GP_TB` | Combat Uniform Long (Plaid Dark Foliage, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CLES_TP_BB` | Combat Uniform Long (Plaid Light Earth, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_CLFS_GP_BB` | Combat Uniform Long (Plaid Light Foliage, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long (Plaid Dark Blue, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long (Plaid Light Blue, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long (Plaid Light Red, Tan, Black) | `tacs_Uniform_Base`
@@ -138,6 +143,11 @@ Object | `tacs_Uniform_Combat_RS_TS_BP_BB` | Combat Uniform Rolled (Tan, Black, 
 Object | `tacs_Uniform_Combat_RS_TS_GP_BB` | Combat Uniform Rolled (Tan, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_TS_GP_TB` | Combat Uniform Rolled (Tan, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_TS_TP_TB` | Combat Uniform Rolled (Tan, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CBPS_BP_BB` | Combat Uniform Rolled (Buffalo Plaid, Black, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CDES_TP_TB` | Combat Uniform Rolled (Plaid Dark Earth, Tan, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CDFS_GP_TB` | Combat Uniform Rolled (Plaid Dark Foliage, Green, Tan) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CLES_TP_BB` | Combat Uniform Rolled (Plaid Light Earth, Tan, Black) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_CLFS_GP_BB` | Combat Uniform Rolled (Plaid Light Foliage, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_CDBS_GP_TB` | Combat Uniform Rolled (Plaid Dark Blue, Green, Tan) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_CLBS_GP_BB` | Combat Uniform Rolled (Plaid Light Blue, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_RS_CLRS_TP_BB` | Combat Uniform Rolled (Plaid Light Red, Tan, Black) | `tacs_Uniform_Base`
@@ -216,6 +226,11 @@ Item | `tacs_Item_Uniform_Combat_LS_TS_BP_BB` | Combat Uniform Long (Tan, Black,
 Item | `tacs_Item_Uniform_Combat_LS_TS_GP_BB` | Combat Uniform Long (Tan, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_TS_GP_TB` | Combat Uniform Long (Tan, Green, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_TS_TP_TB` | Combat Uniform Long (Tan, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CBPS_BP_BB` | Combat Uniform Long (Buffalo Plaid, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CDES_TP_TB` | Combat Uniform Long (Plaid Dark Earth, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CDFS_GP_TB` | Combat Uniform Long (Plaid Dark Foliage, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CLES_TP_BB` | Combat Uniform Long (Plaid Light Earth, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_CLFS_GP_BB` | Combat Uniform Long (Plaid Light Foliage, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_CDBS_GP_TB` | Combat Uniform Long (Plaid Dark Blue, Green, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_CLBS_GP_BB` | Combat Uniform Long (Plaid Light Blue, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_CLRS_TP_BB` | Combat Uniform Long (Plaid Light Red, Tan, Black) | `Item_Base_F`
@@ -234,6 +249,11 @@ Item | `tacs_Item_Uniform_Combat_RS_TS_BP_BB` | Combat Uniform Rolled (Tan, Blac
 Item | `tacs_Item_Uniform_Combat_RS_TS_GP_BB` | Combat Uniform Rolled (Tan, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_TS_GP_TB` | Combat Uniform Rolled (Tan, Green, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_TS_TP_TB` | Combat Uniform Rolled (Tan, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CBPS_BP_BB` | Combat Uniform Rolled (Buffalo Plaid, Black, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CDES_TP_TB` | Combat Uniform Rolled (Plaid Dark Earth, Tan, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CDFS_GP_TB` | Combat Uniform Rolled (Plaid Dark Foliage, Green, Tan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CLES_TP_BB` | Combat Uniform Rolled (Plaid Light Earth, Tan, Black) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_CLFS_GP_BB` | Combat Uniform Rolled (Plaid Light Foliage, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_CDBS_GP_TB` | Combat Uniform Rolled (Plaid Dark Blue, Green, Tan) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_CLBS_GP_BB` | Combat Uniform Rolled (Plaid Light Blue, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_RS_CLRS_TP_BB` | Combat Uniform Rolled (Plaid Light Red, Tan, Black) | `Item_Base_F`
@@ -319,6 +339,11 @@ Object | `tacs_Unit_Combat_LS_TS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_TS_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_WS_WP_WB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_C_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Combat_LS_CBPS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CDES_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CDFS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CLES_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CLFS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_CDBS_GP_TB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CLBS_GP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CLRS_TP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
@@ -338,6 +363,11 @@ Object | `tacs_Unit_Combat_RS_TS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_TS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_TS_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_C_Base` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CBPS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_RS_CDES_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_RS_CDFS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_RS_CLES_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_RS_CLFS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_RS_CDBS_GP_TB` | / | `tacs_Unit_Combat_RS_C_Base`
 Object | `tacs_Unit_Combat_RS_CLBS_GP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
 Object | `tacs_Unit_Combat_RS_CLRS_TP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
@@ -463,7 +493,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 460_
+_Total: 490_
 
 **Legend:**  
 Object - Standard object  
