@@ -15,6 +15,10 @@ _Replace `hemtt` with `hemtt.exe` on Windows._
 - Run `$ hemtt build --release` to create a release build  (add `-f` to overwrite already built release)
 - Run `$ hemtt clean` to clean build files (add `-f` to clean releases as well)
 
+#### Windows Helpers
+
+- Double-click `build.bat` to create a development build
+
 
 ### 3. File Patching
 
