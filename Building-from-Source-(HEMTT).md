@@ -1,12 +1,12 @@
-### 1. Requirements
+### Requirements
 
 - Arma 3
 - Arma 3 Tools (available on Steam)
 - Run Arma 3 and Arma 3 Tools directly from Steam once to install registry entries (and again after every update)
 - [HEMTT](https://github.com/synixebrett/HEMTT/releases) (>=v0.7 - unreleased, use [this build](https://ci.appveyor.com/project/synixebrett/hemtt/builds/25374852/job/edynlwrqq69ns8at/artifacts)) binary placed in project root
-  - `hemtt` on Linux and `hemtt.exe` on Windows
+  - `hemtt` (Linux) or `hemtt.exe` (Windows) or `setup.exe` (Windows global install)
 
-### 2. Procedure
+### Procedure
 
 _Replace `hemtt` with `hemtt.exe` on Windows._
 
@@ -20,7 +20,7 @@ _Replace `hemtt` with `hemtt.exe` on Windows._
 - Double-click `build.bat` to create a development build
 
 
-### 3. File Patching
+### File Patching
 
 File Patching allows you to change the files in an addon while the game is running, requiring only a restart of the mission. This makes it great for debugging, as it cuts down the time required between tests. Note that this only works with development build.
 
