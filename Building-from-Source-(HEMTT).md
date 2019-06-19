@@ -3,7 +3,7 @@
 - Arma 3
 - Arma 3 Tools (available on Steam)
 - Run Arma 3 and Arma 3 Tools directly from Steam once to install registry entries (and again after every update)
-- [HEMTT](https://github.com/synixebrett/HEMTT/releases) (>=v0.7 - unreleased, use [this build]((https://ci.appveyor.com/project/synixebrett/hemtt/builds/25392464/job/3ekpo3xk7x5g2isv/artifacts)) binary placed in project root
+- [HEMTT](https://github.com/synixebrett/HEMTT/releases) (>=v0.7 - unreleased, use [this build](https://ci.appveyor.com/project/synixebrett/hemtt/builds/25392464/job/3ekpo3xk7x5g2isv/artifacts)) binary placed in project root
   - `hemtt` (Linux) or `hemtt.exe` (Windows) or `setup.exe` (Windows global install)
 
 ### Procedure
