@@ -1,4 +1,4 @@
-_Generated on: 2019/06/23_
+_Generated on: 2019/07/03_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -363,11 +363,11 @@ Object | `tacs_Unit_Combat_RS_TS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_TS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_TS_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_C_Base` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CBPS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_RS_CDES_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_RS_CDFS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_RS_CLES_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_RS_CLFS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_RS_CBPS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CDES_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CDFS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CLES_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CLFS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_CDBS_GP_TB` | / | `tacs_Unit_Combat_RS_C_Base`
 Object | `tacs_Unit_Combat_RS_CLBS_GP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
 Object | `tacs_Unit_Combat_RS_CLRS_TP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
