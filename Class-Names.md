@@ -1,4 +1,4 @@
-_Generated on: 2019/07/10_
+_Generated on: 2019/07/12_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -38,6 +38,9 @@ Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Bas
 Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
 Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
 Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
 Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
@@ -47,6 +50,9 @@ Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarr
 Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
@@ -493,7 +499,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 490_
+_Total: 496_
 
 **Legend:**  
 Object - Standard object  
