@@ -1,93 +1,124 @@
-_Generated on: 2019/07/15_
+_Generated on: 2019/07/16_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
-Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
-Object | `tacs_Goggles_Green` | Tactical Goggles (Green) | `G_Combat`
-Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
-Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
-Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Digital` | Kitbag Medic (Digital) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_MTP` | Kitbag Medic (MTP) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
-Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
-Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
-Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
-Object | `tacs_Box_Wearables` | [TACS] Wearables | `B_supplyCrate_F`
-Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
-Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
-Object | `tacs_Offroad_I_Black` | Offroad (Black) | `Offroad_01_unarmed_base_F`
-Object | `tacs_Offroad_B_Black` | Offroad (Black) | `tacs_Offroad_I_Black`
-Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `Offroad_01_armed_base_F`
-Object | `tacs_Offroad_B_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_I_Armed_Black`
-Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
-Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
-Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
-Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
-Object | `tacs_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
-Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Cap_TanLogo` | Cap (Tan) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Cap_Earpiece_BlackLogo` | Cap Earpiece (Black) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Cap_Earpiece_TanLogo` | Cap Earpiece (Tan) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Cap_Backwards_BlackLogo` | Cap Backwards (Black) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Cap_Backwards_TanLogo` | Cap Backwards (Tan) Logo | `Headgear_Base_F`
-Item | `tacs_Item_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `Headgear_Base_F`
-Item | `tacs_Item_Helmet_Ballistic_White` | Combat Helmet (White) | `Headgear_Base_F`
-Item | `tacs_Item_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `Headgear_Base_F`
-Item | `tacs_Item_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `Headgear_Base_F`
-Item | `tacs_Item_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `Headgear_Base_F`
-Item | `tacs_Item_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `Headgear_Base_F`
-Item | `tacs_Item_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `Headgear_Base_F`
-Item | `tacs_Item_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `Headgear_Base_F`
-Item | `tacs_Item_Hat_Boonie_UCP` | Boonie Hat (UCP) | `Headgear_Base_F`
-Item | `tacs_Item_Hat_Beret_BlackLogo` | Beret (Black) Logo | `Headgear_Base_F`
-Object | `tacs_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `H_Cap_headphones`
-Object | `tacs_Cap_BlackLogo` | Cap (Black) Logo | `H_Cap_red`
-Object | `tacs_Cap_TanLogo` | Cap (Tan) Logo | `H_Cap_red`
-Object | `tacs_Cap_Earpiece_BlackLogo` | Cap Earpiece (Black) Logo | `H_Cap_red`
-Object | `tacs_Cap_Earpiece_TanLogo` | Cap Earpiece (Tan) Logo | `H_Cap_red`
-Object | `tacs_Cap_Backwards_BlackLogo` | Cap Backwards (Black) Logo | `H_Cap_red`
-Object | `tacs_Cap_Backwards_TanLogo` | Cap Backwards (Tan) Logo | `H_Cap_red`
-Object | `tacs_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `H_HelmetB`
-Object | `tacs_Helmet_Ballistic_White` | Combat Helmet (White) | `H_HelmetB`
-Object | `tacs_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `H_HelmetSpecB`
-Object | `tacs_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `H_HelmetSpecB`
-Object | `tacs_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `H_PilotHelmetHeli_B`
-Object | `tacs_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `H_Booniehat_khk`
-Object | `tacs_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `H_Booniehat_khk`
-Object | `tacs_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `H_Booniehat_khk`
-Object | `tacs_Hat_Boonie_UCP` | Boonie Hat (UCP) | `H_Booniehat_khk`
-Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
+Object | `tacs_Unit_Underwear_BlackLogo` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Underwear_WhiteLogo` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Underwear_BlueLogo` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Underwear_GreenLogo` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Combat_LS_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Combat_LS_BS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_BS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_BS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_BS_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_BS_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_GS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_GS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_GS_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_BS_DGP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_TS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_TS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_TS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_TS_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_WS_WP_WB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_C_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Combat_LS_CBPS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CDES_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CDFS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CLES_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CLFS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_CDBS_GP_TB` | / | `tacs_Unit_Combat_LS_C_Base`
+Object | `tacs_Unit_Combat_LS_CLBS_GP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
+Object | `tacs_Unit_Combat_LS_CLRS_TP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
+Object | `tacs_Unit_Combat_LS_CPS_BP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
+Object | `tacs_Unit_Combat_RS_Base` | / | `B_Soldier_03_f`
+Object | `tacs_Unit_Combat_RS_BS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_BS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_BS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_BS_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_BS_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_GS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_GS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_GS_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_BS_DGP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_TS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_TS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_TS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_TS_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_C_Base` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CBPS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CDES_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CDFS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CLES_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CLFS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_CDBS_GP_TB` | / | `tacs_Unit_Combat_RS_C_Base`
+Object | `tacs_Unit_Combat_RS_CLBS_GP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
+Object | `tacs_Unit_Combat_RS_CLRS_TP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
+Object | `tacs_Unit_Combat_RS_CPS_BP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
+Object | `tacs_Unit_Garment_LS_Base` | / | `I_Soldier_base_F`
+Object | `tacs_Unit_Garment_LS_BS_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_BS_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_OS_EP_TB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_GS_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_GS_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_GS_EP_TB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_ES_EP_TB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_ES_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_ES_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_TS_TP_TB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_GS_TP_TB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_TS_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_OS_TP_TB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_LS_TS_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
+Object | `tacs_Unit_Garment_RS_Base` | / | `I_Soldier_02_F`
+Object | `tacs_Unit_Garment_RS_BS_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_BS_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_OS_EP_TB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_GS_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_GS_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_GS_EP_TB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_ES_EP_TB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_ES_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_ES_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_TS_TP_TB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_GS_TP_TB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_TS_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_OS_TP_TB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Garment_RS_TS_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
+Object | `tacs_Unit_Polo_TP_Base` | / | `B_RangeMaster_F`
+Object | `tacs_Unit_Polo_TP_LS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_LS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_TS_GP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_TS_GP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_BS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_BS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_BS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_BS_LP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_LS_GP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_LS_GP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_OS_TP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_OS_TP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_OS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_OS_LP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_GS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_GS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_WS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_WS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_WS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_WS_LP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_WS_GP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_TP_WS_GP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_CP_LS_TP_OB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_CP_RS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_CP_BS_TP_BB` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_Polo_CP_BS_TP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
+Object | `tacs_Unit_TShirt_JP_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_TShirt_JP_GS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Unit_TShirt_JP_GS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Unit_TShirt_JP_BS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Unit_TShirt_JP_BS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Unit_TShirt_JP_LS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Unit_TShirt_JP_WS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_CP_LS_TP_OB`
 Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
 Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Polo_TP_LS_TP_TB`
@@ -108,6 +139,7 @@ Object | `tacs_Unit_I_PilotHeli` | Helicopter Pilot | `tacs_Unit_Combat_RS_BS_GP
 Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
 Object | `tacs_Unit_I_VIP` | VIP | `Civilian_F`
 Object | `tacs_Unit_B_VIP` | VIP | `tacs_Unit_I_VIP`
+Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
 Object | `tacs_Underwear_BlackLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_WhiteLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_BlueLogo` | / | `U_BasicBody`
@@ -325,123 +357,91 @@ Item | `tacs_Item_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, White, Bl
 Item | `tacs_Item_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Suit_VIP` | VIP Suit | `Item_Base_F`
-Object | `tacs_Unit_Underwear_BlackLogo` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_Underwear_WhiteLogo` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_Underwear_BlueLogo` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_Underwear_GreenLogo` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_Combat_LS_Base` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_Combat_LS_BS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_BS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_BS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_BS_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_BS_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_GS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_GS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_GS_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_BS_DGP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_TS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_TS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_TS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_TS_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_WS_WP_WB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_C_Base` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_Combat_LS_CBPS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_CDES_TP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_CDFS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_CLES_TP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_CLFS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
-Object | `tacs_Unit_Combat_LS_CDBS_GP_TB` | / | `tacs_Unit_Combat_LS_C_Base`
-Object | `tacs_Unit_Combat_LS_CLBS_GP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
-Object | `tacs_Unit_Combat_LS_CLRS_TP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
-Object | `tacs_Unit_Combat_LS_CPS_BP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
-Object | `tacs_Unit_Combat_RS_Base` | / | `B_Soldier_03_f`
-Object | `tacs_Unit_Combat_RS_BS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_BS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_BS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_BS_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_BS_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_GS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_GS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_GS_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_BS_DGP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_TS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_TS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_TS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_TS_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_C_Base` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CBPS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CDES_TP_TB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CDFS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CLES_TP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CLFS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
-Object | `tacs_Unit_Combat_RS_CDBS_GP_TB` | / | `tacs_Unit_Combat_RS_C_Base`
-Object | `tacs_Unit_Combat_RS_CLBS_GP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
-Object | `tacs_Unit_Combat_RS_CLRS_TP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
-Object | `tacs_Unit_Combat_RS_CPS_BP_BB` | / | `tacs_Unit_Combat_RS_C_Base`
-Object | `tacs_Unit_Garment_LS_Base` | / | `I_Soldier_base_F`
-Object | `tacs_Unit_Garment_LS_BS_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_BS_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_OS_EP_TB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_GS_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_GS_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_GS_EP_TB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_ES_EP_TB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_ES_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_ES_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_TS_TP_TB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_GS_TP_TB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_TS_GP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_OS_TP_TB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_LS_TS_BP_BB` | / | `tacs_Unit_Garment_LS_Base`
-Object | `tacs_Unit_Garment_RS_Base` | / | `I_Soldier_02_F`
-Object | `tacs_Unit_Garment_RS_BS_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_BS_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_OS_EP_TB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_GS_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_GS_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_GS_EP_TB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_ES_EP_TB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_ES_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_ES_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_TS_TP_TB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_GS_TP_TB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_TS_GP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_OS_TP_TB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Garment_RS_TS_BP_BB` | / | `tacs_Unit_Garment_RS_Base`
-Object | `tacs_Unit_Polo_TP_Base` | / | `B_RangeMaster_F`
-Object | `tacs_Unit_Polo_TP_LS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_LS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_TS_GP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_TS_GP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_BS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_BS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_BS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_BS_LP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_LS_GP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_LS_GP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_OS_TP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_OS_TP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_OS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_OS_LP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_GS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_GS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_WS_TP_TB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_WS_TP_TB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_WS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_WS_LP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_WS_GP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_TP_WS_GP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_CP_LS_TP_OB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_CP_RS_LP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_CP_BS_TP_BB` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_Polo_CP_BS_TP_BB_NoLogo` | / | `tacs_Unit_Polo_TP_Base`
-Object | `tacs_Unit_TShirt_JP_Base` | / | `B_Soldier_base_F`
-Object | `tacs_Unit_TShirt_JP_GS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_TShirt_JP_GS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_TShirt_JP_BS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_TShirt_JP_BS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_TShirt_JP_LS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_TShirt_JP_WS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Box_Wearables` | [TACS] Wearables | `B_supplyCrate_F`
+Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
+Object | `tacs_Goggles_Green` | Tactical Goggles (Green) | `G_Combat`
+Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
+Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
+Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
+Object | `tacs_Offroad_I_Black` | Offroad (Black) | `Offroad_01_unarmed_base_F`
+Object | `tacs_Offroad_B_Black` | Offroad (Black) | `tacs_Offroad_I_Black`
+Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `Offroad_01_armed_base_F`
+Object | `tacs_Offroad_B_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_I_Armed_Black`
+Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
+Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
+Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
+Object | `tacs_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
+Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Cap_TanLogo` | Cap (Tan) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Cap_Earpiece_BlackLogo` | Cap Earpiece (Black) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Cap_Earpiece_TanLogo` | Cap Earpiece (Tan) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Cap_Backwards_BlackLogo` | Cap Backwards (Black) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Cap_Backwards_TanLogo` | Cap Backwards (Tan) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Ballistic_White` | Combat Helmet (White) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `Headgear_Base_F`
+Item | `tacs_Item_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `Headgear_Base_F`
+Item | `tacs_Item_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `Headgear_Base_F`
+Item | `tacs_Item_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `Headgear_Base_F`
+Item | `tacs_Item_Hat_Boonie_UCP` | Boonie Hat (UCP) | `Headgear_Base_F`
+Item | `tacs_Item_Hat_Beret_BlackLogo` | Beret (Black) Logo | `Headgear_Base_F`
+Object | `tacs_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `H_Cap_headphones`
+Object | `tacs_Cap_BlackLogo` | Cap (Black) Logo | `H_Cap_red`
+Object | `tacs_Cap_TanLogo` | Cap (Tan) Logo | `H_Cap_red`
+Object | `tacs_Cap_Earpiece_BlackLogo` | Cap Earpiece (Black) Logo | `H_Cap_red`
+Object | `tacs_Cap_Earpiece_TanLogo` | Cap Earpiece (Tan) Logo | `H_Cap_red`
+Object | `tacs_Cap_Backwards_BlackLogo` | Cap Backwards (Black) Logo | `H_Cap_red`
+Object | `tacs_Cap_Backwards_TanLogo` | Cap Backwards (Tan) Logo | `H_Cap_red`
+Object | `tacs_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `H_HelmetB`
+Object | `tacs_Helmet_Ballistic_White` | Combat Helmet (White) | `H_HelmetB`
+Object | `tacs_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `H_HelmetSpecB`
+Object | `tacs_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `H_HelmetSpecB`
+Object | `tacs_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `H_PilotHelmetHeli_B`
+Object | `tacs_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `H_Booniehat_khk`
+Object | `tacs_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `H_Booniehat_khk`
+Object | `tacs_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `H_Booniehat_khk`
+Object | `tacs_Hat_Boonie_UCP` | Boonie Hat (UCP) | `H_Booniehat_khk`
+Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
+Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Digital` | Kitbag Medic (Digital) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_MTP` | Kitbag Medic (MTP) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
+Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
+Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
+Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Item | `tacs_Item_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
@@ -452,6 +452,12 @@ Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
+Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
+Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
+Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
+Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
+Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
+Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 Object | `tacs_BWA3_I_Eagle_Fleck` | Eagle IV (Flecktarn) | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Fleck` | Eagle IV (Flecktarn) | `tacs_BWA3_I_Eagle_Fleck`
 Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `BWA3_Eagle_FLW100_Fleck`
@@ -492,12 +498,6 @@ Object | `tacs_MELB_I_H6M_Black` | OH-6M (Black) | `MELB_H6M`
 Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
-Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
-Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
-Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
-Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
-Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
-Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
 _Total: 496_
 
