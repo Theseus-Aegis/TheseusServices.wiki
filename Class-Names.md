@@ -1,4 +1,4 @@
-_Generated on: 2019/07/16_
+_Generated on: 2019/08/06_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -367,6 +367,24 @@ Object | `tacs_Offroad_I_Black` | Offroad (Black) | `Offroad_01_unarmed_base_F`
 Object | `tacs_Offroad_B_Black` | Offroad (Black) | `tacs_Offroad_I_Black`
 Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `Offroad_01_armed_base_F`
 Object | `tacs_Offroad_B_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_I_Armed_Black`
+Object | `tacs_Polaris_I_Black` | Polaris DAGOR (Black) | `LSV_01_unarmed_base_F`
+Object | `tacs_Polaris_B_Black` | Polaris DAGOR (Black) | `tacs_Polaris_I_Black`
+Object | `tacs_Polaris_I_Tan` | Polaris DAGOR (Tan) | `tacs_Polaris_I_Black`
+Object | `tacs_Polaris_B_Tan` | Polaris DAGOR (Tan) | `tacs_Polaris_I_Tan`
+Object | `tacs_Polaris_I_Green` | Polaris DAGOR (Green) | `B_T_LSV_01_unarmed_F`
+Object | `tacs_Polaris_B_Green` | Polaris DAGOR (Green) | `tacs_Polaris_I_Green`
+Object | `tacs_Polaris_I_Armed_Black` | Polaris DAGOR (XM312) (Black) | `LSV_01_armed_base_F`
+Object | `tacs_Polaris_B_Armed_Black` | Polaris DAGOR (XM312) (Black) | `tacs_Polaris_I_Armed_Black`
+Object | `tacs_Polaris_I_Armed_Tan` | Polaris DAGOR (XM312) (Tan) | `tacs_Polaris_I_Armed_Black`
+Object | `tacs_Polaris_B_Armed_Tan` | Polaris DAGOR (XM312) (Tan) | `tacs_Polaris_I_Armed_Tan`
+Object | `tacs_Polaris_I_Armed_Green` | Polaris DAGOR (XM312) (Green) | `B_T_LSV_01_armed_F`
+Object | `tacs_Polaris_B_Armed_Green` | Polaris DAGOR (XM312) (Green) | `tacs_Polaris_I_Armed_Green`
+Object | `tacs_Polaris_I_AT_Black` | Polaris DAGOR (Mini-Spike AT) (Black) | `LSV_01_AT_base_F`
+Object | `tacs_Polaris_B_AT_Black` | Polaris DAGOR (Mini-Spike AT) (Black) | `tacs_Polaris_I_AT_Black`
+Object | `tacs_Polaris_I_AT_Tan` | Polaris DAGOR (Mini-Spike AT) (Tan) | `tacs_Polaris_I_AT_Black`
+Object | `tacs_Polaris_B_AT_Tan` | Polaris DAGOR (Mini-Spike AT) (Tan) | `tacs_Polaris_I_AT_Tan`
+Object | `tacs_Polaris_I_AT_Green` | Polaris DAGOR (Mini-Spike AT) (Green) | `B_T_LSV_01_AT_F`
+Object | `tacs_Polaris_B_AT_Green` | Polaris DAGOR (Mini-Spike AT) (Green) | `tacs_Polaris_I_AT_Green`
 Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
@@ -378,6 +396,7 @@ Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `Vest_Base_F`
 Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
 Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
 Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
@@ -390,6 +409,7 @@ Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrie
 Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
@@ -499,7 +519,7 @@ Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 
-_Total: 496_
+_Total: 516_
 
 **Legend:**  
 Object - Standard object  
