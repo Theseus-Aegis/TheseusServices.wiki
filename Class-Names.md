@@ -1,4 +1,4 @@
-_Generated on: 2019/09/10_
+_Generated on: 2019/10/26_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -467,8 +467,8 @@ Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `Weapon_Base_F
 Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
 Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
 Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
-Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_F`
-Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_F`
+Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_Black_F`
+Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_Black_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
