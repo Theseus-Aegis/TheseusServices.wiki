@@ -1,4 +1,4 @@
-_Generated on: 2019/10/26_
+_Generated on: 2019/12/17_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -462,13 +462,13 @@ Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
 Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
 Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
-Item | `tacs_Item_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `Weapon_Base_F`
-Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `Weapon_Base_F`
+Item | `tacs_Item_MX_BlackCamo` | MX (Black Camo) | `Weapon_Base_F`
+Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
 Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
 Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
-Object | `tacs_MX_BlackCamo` | MX 6.5 mm (Black Camo) | `arifle_MX_Black_F`
-Object | `tacs_MX_GL_BlackCamo` | MX 3GL 6.5 mm (Black Camo) | `arifle_MX_GL_Black_F`
+Object | `tacs_MX_BlackCamo` | MX (Black Camo) | `arifle_MX_Black_F`
+Object | `tacs_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `arifle_MX_GL_Black_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
