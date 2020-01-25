@@ -1,4 +1,4 @@
-_Generated on: 2019/12/17_
+_Generated on: 2020/01/25_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -459,6 +459,7 @@ Object | `tacs_Backpack_Kitbag_Medic_MTP` | Kitbag Medic (MTP) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_RGR` | Kitbag Medic (RGR) | `B_Kitbag_Base`
 Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
 Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
@@ -519,7 +520,7 @@ Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 
-_Total: 516_
+_Total: 517_
 
 **Legend:**  
 Object - Standard object  
