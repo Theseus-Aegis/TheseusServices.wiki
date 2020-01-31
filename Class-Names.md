@@ -119,21 +119,21 @@ Object | `tacs_Unit_TShirt_JP_BS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_BS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_LS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_WS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
-Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_CP_LS_TP_OB`
+Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_TP_BS_TP_TB`
 Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
-Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Polo_TP_LS_TP_TB`
+Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Combat_LS_BS_TP_TB`
 Object | `tacs_Unit_B_Contractor` | Contractor | `tacs_Unit_I_Contractor`
-Object | `tacs_Unit_I_Contractor_GL` | Contractor (GL) | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_I_Contractor_GL` | Contractor (GL) | `tacs_Unit_Combat_LS_BS_TP_TB`
 Object | `tacs_Unit_B_Contractor_GL` | Contractor (GL) | `tacs_Unit_I_Contractor_GL`
-Object | `tacs_Unit_I_Engineer` | Engineer | `tacs_Unit_Polo_TP_LS_TP_TB`
+Object | `tacs_Unit_I_Engineer` | Engineer | `tacs_Unit_Combat_RS_GS_BP_BB`
 Object | `tacs_Unit_B_Engineer` | Engineer | `tacs_Unit_I_Engineer`
 Object | `tacs_Unit_I_Medic` | Medic | `tacs_Unit_Combat_RS_BS_GP_BB`
 Object | `tacs_Unit_B_Medic` | Medic | `tacs_Unit_I_Medic`
-Object | `tacs_Unit_I_Specialist` | Specialist (LMG) | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_Specialist` | Specialist (LMG) | `tacs_Unit_I_Specialist`
-Object | `tacs_Unit_I_TeamLeader` | Team Leader | `tacs_Unit_TShirt_JP_GS_LP_BB`
+Object | `tacs_Unit_I_Specialist` | Machine Gunner | `tacs_Unit_Combat_RS_GS_BP_BB`
+Object | `tacs_Unit_B_Specialist` | Machine Gunner | `tacs_Unit_I_Specialist`
+Object | `tacs_Unit_I_TeamLeader` | Team Leader | `tacs_Unit_Combat_RS_BS_TP_BB`
 Object | `tacs_Unit_B_TeamLeader` | Team Leader | `tacs_Unit_I_TeamLeader`
-Object | `tacs_Unit_I_Marksman` | Marksman | `tacs_Unit_TShirt_JP_GS_LP_BB`
+Object | `tacs_Unit_I_Marksman` | Marksman | `tacs_Unit_Garment_RS_GS_GP_BB`
 Object | `tacs_Unit_B_Marksman` | Marksman | `tacs_Unit_I_Marksman`
 Object | `tacs_Unit_I_PilotHeli` | Helicopter Pilot | `tacs_Unit_Combat_RS_BS_GP_BB`
 Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
@@ -473,6 +473,8 @@ Object | `tacs_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `arifle_MX_GL_Black_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
+Object | `tacs_MX_BlackCamo_ACO` | / | `tacs_MX_BlackCamo`
+Object | `tacs_MX_GL_BlackCamo_ACO` | / | `tacs_MX_GL_BlackCamo`
 Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
 Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
 Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
@@ -519,8 +521,12 @@ Object | `tacs_MELB_I_H6M_Black` | OH-6M (Black) | `MELB_H6M`
 Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
+Object | `tacs_MXM_Black_HAMR` | / | `arifle_MXM_Black_F`
+Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
+Object | `tacs_M249_Holo` | / | `LMG_03_F`
+Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 517_
+_Total: 523_
 
 **Legend:**  
 Object - Standard object  
