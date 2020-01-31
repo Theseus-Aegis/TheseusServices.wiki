@@ -1,4 +1,4 @@
-## **[Building with HEMTT](https://github.com/Theseus-Aegis/TheseusServices/wiki/Building-from-Source-(HEMTT)) is recommended instead!
+## [Building with HEMTT](https://github.com/Theseus-Aegis/TheseusServices/wiki/Building-from-Source-(HEMTT)) is recommended instead!
 
 ### 1. Requirements
 
