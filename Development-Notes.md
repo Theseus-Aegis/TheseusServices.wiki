@@ -12,3 +12,4 @@ $ rm *.png
 $ rename "tacs_" "" *
 $ rename "_I_" "_" *
 ```
+_Make sure color grading is equivalent to Vanilla Editor Asset Previews!_
