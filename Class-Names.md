@@ -1,4 +1,4 @@
-_Generated on: 2020/01/31_
+_Generated on: 2020/02/01_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -501,6 +501,13 @@ Object | `tacs_BWA3_I_Eagle_Tan` | Eagle IV (Tan) | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
 Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
 Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
+Object | `tacs_Arcadian_Base` | / | `CUP_SUV_Unarmed_Base`
+Object | `tacs_Arcadian_I_Black` | / | `tacs_Arcadian_Base`
+Object | `tacs_Arcadian_B_Black` | / | `tacs_Arcadian_I_Black`
+Object | `tacs_Arcadian_I_Tan` | / | `tacs_Arcadian_I_Black`
+Object | `tacs_Arcadian_B_Tan` | / | `tacs_Arcadian_I_Tan`
+Object | `tacs_Arcadian_I_Green` | / | `tacs_Arcadian_I_Black`
+Object | `tacs_Arcadian_B_Green` | / | `tacs_Arcadian_I_Green`
 Object | `tacs_MELB_I_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `MELB_AH6M_H`
 Object | `tacs_MELB_B_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_H_Theseus_Black`
 Object | `tacs_MELB_I_AH6M_L_Theseus_Black` | AH-6M-L Little Bird (Theseus Black) | `MELB_AH6M_L`
@@ -526,7 +533,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 523_
+_Total: 530_
 
 **Legend:**  
 Object - Standard object  
