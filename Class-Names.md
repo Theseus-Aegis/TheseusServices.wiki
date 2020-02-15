@@ -1,4 +1,4 @@
-_Generated on: 2020/02/08_
+_Generated on: 2020/02/15_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -422,6 +422,7 @@ Item | `tacs_Item_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `He
 Item | `tacs_Item_Helmet_Ballistic_White` | Combat Helmet (White) | `Headgear_Base_F`
 Item | `tacs_Item_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `Headgear_Base_F`
 Item | `tacs_Item_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Light_Ballistic_DarkBlack` | Light Combat Helmet (Dark Black) | `Headgear_Base_F`
 Item | `tacs_Item_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `Headgear_Base_F`
@@ -439,6 +440,7 @@ Object | `tacs_Helmet_Ballistic_DarkBlack` | Combat Helmet (Dark Black) | `H_Hel
 Object | `tacs_Helmet_Ballistic_White` | Combat Helmet (White) | `H_HelmetB`
 Object | `tacs_Helmet_Enc_Ballistic_DarkBlack` | Enhanced Combat Helmet (Dark Black) | `H_HelmetSpecB`
 Object | `tacs_Helmet_Enc_Ballistic_White` | Enhanced Combat Helmet (White) | `H_HelmetSpecB`
+Object | `tacs_Helmet_Light_Ballistic_DarkBlack` | Light Combat Helmet (Dark Black) | `H_HelmetB_light_black`
 Object | `tacs_Helmet_PilotHeli_Tan` | Heli Pilot Helmet (Tan) | `H_PilotHelmetHeli_B`
 Object | `tacs_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `H_Booniehat_khk`
 Object | `tacs_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `H_Booniehat_khk`
@@ -533,7 +535,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 530_
+_Total: 532_
 
 **Legend:**  
 Object - Standard object  
