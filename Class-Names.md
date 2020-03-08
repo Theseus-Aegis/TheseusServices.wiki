@@ -477,6 +477,7 @@ Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
 Object | `tacs_MX_BlackCamo_ACO` | / | `tacs_MX_BlackCamo`
 Object | `tacs_MX_GL_BlackCamo_ACO` | / | `tacs_MX_GL_BlackCamo`
+Object | `tacs_30Rnd_65x39_caseless_BlackCamo_mag` | 30Rnd 6.5mm Magazine (Black Camo) | `30Rnd_65x39_caseless_mag`
 Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
 Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
 Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
@@ -535,7 +536,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 532_
+_Total: 533_
 
 **Legend:**  
 Object - Standard object  
