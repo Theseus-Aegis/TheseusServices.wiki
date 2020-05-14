@@ -468,11 +468,13 @@ Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitb
 Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Item | `tacs_Item_MX_BlackCamo` | MX (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `Weapon_Base_F`
+Item | `tacs_Item_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `Weapon_Base_F`
 Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
 Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
 Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
 Object | `tacs_MX_BlackCamo` | MX (Black Camo) | `arifle_MX_Black_F`
 Object | `tacs_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `arifle_MX_GL_Black_F`
+Object | `tacs_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `srifle_EBR_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
@@ -537,7 +539,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 534_
+_Total: 536_
 
 **Legend:**  
 Object - Standard object  
