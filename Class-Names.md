@@ -1,4 +1,4 @@
-_Generated on: 2020/04/30_
+_Generated on: 2020/05/14_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -453,6 +453,7 @@ Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) L
 Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
 Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_RGR` | Kitbag (RGR) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
@@ -536,7 +537,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 533_
+_Total: 534_
 
 **Legend:**  
 Object - Standard object  
