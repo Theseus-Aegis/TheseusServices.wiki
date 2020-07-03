@@ -463,6 +463,10 @@ Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_B
 Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_RGR` | Kitbag Medic (RGR) | `B_Kitbag_Base`
+Object | `tacs_Backpack_ViperHarness_Coyote` | Viper Harness (Coyote) | `B_ViperHarness_base_F`
+Object | `tacs_Backpack_ViperHarness_Green` | Viper Harness (Green) | `B_ViperHarness_base_F`
+Object | `tacs_Backpack_ViperLightHarness_Coyote` | Viper Light Harness (Coyote) | `B_ViperLightHarness_base_F`
+Object | `tacs_Backpack_ViperLightHarness_Green` | Viper Light Harness (Green) | `B_ViperLightHarness_base_F`
 Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
 Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
@@ -545,7 +549,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 542_
+_Total: 546_
 
 **Legend:**  
 Object - Standard object  
