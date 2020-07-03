@@ -1,4 +1,4 @@
-_Generated on: 2020/06/02_
+_Generated on: 2020/07/03_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -472,6 +472,8 @@ Item | `tacs_Item_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `Weapon_Base_
 Item | `tacs_Item_Mk20_Black_F` | F2000 (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
 Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
+Item | `tacs_Item_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `Launcher_Base_F`
+Item | `tacs_Item_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `Launcher_Base_F`
 Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
 Object | `tacs_MX_BlackCamo` | MX (Black Camo) | `arifle_MX_Black_F`
 Object | `tacs_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `arifle_MX_GL_Black_F`
@@ -479,6 +481,8 @@ Object | `tacs_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `srifle_EBR_F`
 Object | `tacs_Mk20_Black_F` | F2000 (Black Camo) | `arifle_Mk20_plain_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
+Object | `tacs_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `launch_MRAWS_green_F`
+Object | `tacs_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `launch_MRAWS_green_rail_F`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
 Object | `tacs_MX_BlackCamo_ACO` | / | `tacs_MX_BlackCamo`
 Object | `tacs_MX_GL_BlackCamo_ACO` | / | `tacs_MX_GL_BlackCamo`
@@ -541,7 +545,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 538_
+_Total: 542_
 
 **Legend:**  
 Object - Standard object  
