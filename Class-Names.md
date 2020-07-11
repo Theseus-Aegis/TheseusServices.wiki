@@ -1,4 +1,4 @@
-_Generated on: 2020/07/03_
+_Generated on: 2020/07/11_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -119,6 +119,18 @@ Object | `tacs_Unit_TShirt_JP_BS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_BS_TP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_LS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
 Object | `tacs_Unit_TShirt_JP_WS_LP_BB` | / | `tacs_Unit_TShirt_JP_Base`
+Object | `tacs_Unit_TShirt_Floral_Denim_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Floral_JP_BS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Floral_JP_RS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Floral_JP_GS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Floral_JP_WS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Floral_JP_BYS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_TShirt_Floral_Shorts_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Floral_SP_BS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Floral_SP_RS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Floral_SP_GS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Floral_SP_WS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Floral_SP_BYS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
 Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_TP_BS_TP_TB`
 Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
 Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Combat_LS_BS_TP_TB`
@@ -145,6 +157,7 @@ Object | `tacs_Underwear_WhiteLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_BlueLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_GreenLogo` | / | `U_BasicBody`
 Object | `tacs_Uniform_Base` | / | `Uniform_Base`
+Object | `tacs_Uniform_Base_Floral` | / | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `tacs_Uniform_Base`
@@ -250,6 +263,16 @@ Object | `tacs_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black, Blue, Black)
 Object | `tacs_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, White, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue, Blue, Black) Logo | `tacs_Uniform_Base`
 Object | `tacs_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White, Blue, Black) Logo | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Floral_JP_BS_LP_BB` | Hawaiian Shirt, Long Pants (Blue, Denim) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_JP_RS_LP_BB` | Hawaiian Shirt, Long Pants (Maroon, Denim) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_JP_GS_LP_BB` | Hawaiian Shirt, Long Pants (Green, Denim) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_JP_WS_LP_BB` | Hawaiian Shirt, Long Pants (Lavender, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_JP_BYS_LP_BB` | Hawaiian Shirt, Long Pants (Gold, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_SP_BS_LP_BB` | Hawaiian Shirt, Shorts (Blue, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_SP_RS_LP_BB` | Hawaiian Shirt, Shorts (Maroon, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_SP_GS_LP_BB` | Hawaiian Shirt, Shorts (Green, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_SP_WS_LP_BB` | Hawaiian Shirt, Shorts (Lavender, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Floral_SP_BYS_LP_BB` | Hawaiian Shirt, Shorts (Gold, Khaki) | `tacs_Uniform_Base_Floral`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
 Item | `tacs_Item_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `Item_Base_F`
@@ -356,6 +379,16 @@ Item | `tacs_Item_Uniform_TShirt_JP_BS_LP_BB` | T-Shirt, Jeans (Black, Blue, Bla
 Item | `tacs_Item_Uniform_TShirt_JP_BS_TP_BB` | T-Shirt, Jeans (Black, White, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_TShirt_JP_LS_LP_BB` | T-Shirt, Jeans (Blue, Blue, Black) Logo | `Item_Base_F`
 Item | `tacs_Item_Uniform_TShirt_JP_WS_LP_BB` | T-Shirt, Jeans (White, Blue, Black) Logo | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_JP_BS_LP_BB` | Hawaiian Shirt, Long Pants (Blue, Denim) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_JP_RS_LP_BB` | Hawaiian Shirt, Long Pants (Maroon, Denim) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_JP_GS_LP_BB` | Hawaiian Shirt, Long Pants (Green, Denim) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_JP_WS_LP_BB` | Hawaiian Shirt, Long Pants (Lavender, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_JP_BYS_LP_BB` | Hawaiian Shirt, Long Pants (Gold, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_SP_BS_LP_BB` | Hawaiian Shirt, Shorts (Blue, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_SP_RS_LP_BB` | Hawaiian Shirt, Shorts (Maroon, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_SP_GS_LP_BB` | Hawaiian Shirt, Shorts (Green, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_SP_WS_LP_BB` | Hawaiian Shirt, Shorts (Lavender, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Floral_SP_BYS_LP_BB` | Hawaiian Shirt, Shorts (Gold, Khaki) | `Item_Base_F`
 Item | `tacs_Item_Suit_VIP` | VIP Suit | `Item_Base_F`
 Object | `tacs_Box_Wearables` | [TACS] Wearables | `B_supplyCrate_F`
 Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
@@ -549,7 +582,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 546_
+_Total: 579_
 
 **Legend:**  
 Object - Standard object  
