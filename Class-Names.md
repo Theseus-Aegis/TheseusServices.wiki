@@ -1,4 +1,4 @@
-_Generated on: 2020/07/11_
+_Generated on: 2020/08/16_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -426,6 +426,7 @@ Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Bas
 Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_RGR` | Plate Carrier (RGR) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
@@ -439,6 +440,7 @@ Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarr
 Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_RGR` | Plate Carrier (RGR) | `V_PlateCarrier1_rgr`
 Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
@@ -483,6 +485,8 @@ Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) L
 Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_RGR` | Assault Pack Expanded (RGR) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultPack_RGR` | Assault Pack (RGR) | `B_AssaultPack_Base`
 Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
 Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
@@ -582,7 +586,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 579_
+_Total: 583_
 
 **Legend:**  
 Object - Standard object  
