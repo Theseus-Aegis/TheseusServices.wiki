@@ -628,6 +628,8 @@ Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
 Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
+Object | `tacs_C130J_I_Theseus` | / | `CUP_B_C130J_USMC`
+Object | `tacs_C130J_B_Theseus` | / | `tacs_C130J_I_Theseus`
 Object | `tacs_BWA3_I_Eagle_Fleck` | Eagle IV (Flecktarn) | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Fleck` | Eagle IV (Flecktarn) | `tacs_BWA3_I_Eagle_Fleck`
 Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `BWA3_Eagle_FLW100_Fleck`
@@ -680,7 +682,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 677_
+_Total: 679_
 
 **Legend:**  
 Object - Standard object  
