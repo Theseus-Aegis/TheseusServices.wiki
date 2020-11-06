@@ -1,4 +1,4 @@
-_Generated on: 2020/11/04_
+_Generated on: 2020/11/06_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -131,6 +131,20 @@ Object | `tacs_Unit_Floral_SP_RS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Ba
 Object | `tacs_Unit_Floral_SP_GS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
 Object | `tacs_Unit_Floral_SP_WS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
 Object | `tacs_Unit_Floral_SP_BYS_LP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_JP_GY_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_JP_LP_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_BP_LPP_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_BP_LY_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_JP_CB_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_JP_RO_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_JP_RT_BP_BB` | / | `tacs_Unit_TShirt_Floral_Denim_Base`
+Object | `tacs_Unit_Plaid_SP_GY_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_SP_LP_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_SP_LPP_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_SP_LY_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_SP_CB_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_SP_RO_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
+Object | `tacs_Unit_Plaid_SP_RT_BP_BB` | / | `tacs_Unit_TShirt_Floral_Shorts_Base`
 Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_TP_BS_TP_TB`
 Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
 Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Combat_LS_BS_TP_TB`
@@ -273,6 +287,20 @@ Object | `tacs_Uniform_Floral_SP_RS_LP_BB` | Hawaiian Shirt, Shorts (Maroon, Kha
 Object | `tacs_Uniform_Floral_SP_GS_LP_BB` | Hawaiian Shirt, Shorts (Green, Khaki) | `tacs_Uniform_Base_Floral`
 Object | `tacs_Uniform_Floral_SP_WS_LP_BB` | Hawaiian Shirt, Shorts (Lavender, Khaki) | `tacs_Uniform_Base_Floral`
 Object | `tacs_Uniform_Floral_SP_BYS_LP_BB` | Hawaiian Shirt, Shorts (Gold, Khaki) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_JP_GY_BP_BB` | Polo Shirt, Long Pants (Mustard Yellow) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_JP_LP_BP_BB` | Polo Shirt, Long Pants (Antique Pink) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_BP_LPP_BP_BB` | Polo Shirt, Long Pants (Lavender) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_BP_LY_BP_BB` | Polo Shirt, Long Pants (Pastel Yellow) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_JP_CB_BP_BB` | Polo Shirt, Long Pants (Sand) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_JP_RO_BP_BB` | Polo Shirt, Long Pants (Clan Tartan) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_JP_RT_BP_BB` | Polo Shirt, Long Pants (Red) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_GY_BP_BB` | Polo Shirt, Shorts (Mustard Yellow) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_LP_BP_BB` | Polo Shirt, Shorts (Antique Pink) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_LPP_BP_BB` | Polo Shirt, Shorts (Lavender) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_LY_BP_BB` | Polo Shirt, Shorts (Pastel Yellow) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_CB_BP_BB` | Polo Shirt, Shorts (Sand) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_RO_BP_BB` | Polo Shirt, Shorts (Clan Tartan) | `tacs_Uniform_Base_Floral`
+Object | `tacs_Uniform_Plaid_SP_RT_BP_BB` | Polo Shirt, Shorts (Red) | `tacs_Uniform_Base_Floral`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
 Item | `tacs_Item_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `Item_Base_F`
@@ -389,6 +417,20 @@ Item | `tacs_Item_Uniform_Floral_SP_RS_LP_BB` | Hawaiian Shirt, Shorts (Maroon, 
 Item | `tacs_Item_Uniform_Floral_SP_GS_LP_BB` | Hawaiian Shirt, Shorts (Green, Khaki) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Floral_SP_WS_LP_BB` | Hawaiian Shirt, Shorts (Lavender, Khaki) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Floral_SP_BYS_LP_BB` | Hawaiian Shirt, Shorts (Gold, Khaki) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_JP_GY_BP_BB` | Polo Shirt, Long Pants (Mustard Yellow) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_JP_LP_BP_BB` | Polo Shirt, Long Pants (Antique Pink) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_BP_LP_BP_BB` | / | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_BP_LY_BP_BB` | Polo Shirt, Long Pants (Pastel Yellow) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_JP_CB_BP_BB` | Polo Shirt, Long Pants (Sand) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_JP_RO_BP_BB` | Polo Shirt, Long Pants (Clan Tartan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_JP_RT_BP_BB` | Polo Shirt, Long Pants (Red) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_GY_BP_BB` | Polo Shirt, Shorts (Mustard Yellow) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_LP_BP_BB` | Polo Shirt, Shorts (Antique Pink) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_LPP_BP_BB` | Polo Shirt, Shorts (Lavender) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_LY_BP_BB` | Polo Shirt, Shorts (Pastel Yellow) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_CB_BP_BB` | Polo Shirt, Shorts (Sand) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_RO_BP_BB` | Polo Shirt, Shorts (Clan Tartan) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Plaid_SP_RT_BP_BB` | Polo Shirt, Shorts (Red) | `Item_Base_F`
 Item | `tacs_Item_Suit_VIP` | VIP Suit | `Item_Base_F`
 Object | `tacs_Box_Wearables` | [TACS] Wearables | `B_supplyCrate_F`
 Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
@@ -586,7 +628,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 583_
+_Total: 625_
 
 **Legend:**  
 Object - Standard object  
