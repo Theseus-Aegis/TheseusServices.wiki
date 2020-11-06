@@ -474,6 +474,8 @@ Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) 
 Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `Vest_Base_F`
 Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_Modular_Black` | Modular Carrier Vest (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `Vest_Base_F`
 Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
 Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
 Object | `tacs_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `V_PlateCarrier1_rgr`
@@ -488,6 +490,8 @@ Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `
 Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `V_PlateCarrierGL_rgr`
 Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
+Object | `tacs_Vest_Modular_Black` | Modular Carrier Vest (Black) | `V_CarrierRigKBT_01_EAF_F`
+Object | `tacs_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `tacs_Vest_Modular_Black`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_TanLogo` | Cap (Tan) Logo | `Headgear_Base_F`
@@ -506,6 +510,30 @@ Item | `tacs_Item_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `Headg
 Item | `tacs_Item_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Boonie_UCP` | Boonie Hat (UCP) | `Headgear_Base_F`
 Item | `tacs_Item_Hat_Beret_BlackLogo` | Beret (Black) Logo | `Headgear_Base_F`
+Item | `tacs_Item_Helmet_Modular_Black` | Advanced Modular Helmet (Black) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_Green` | Advanced Modular Helmet (Green) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_Coyote` | Advanced Modular Helmet (Coyote) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_AU` | Advanced Modular Helmet (A-TACS AU) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_FG` | Advanced Modular Helmet (A-TACS FG) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_RGR` | Advanced Modular Helmet (RGR) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_Headset_Black` | Advanced Modular Helmet, Headset (Black) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Headset_Green` | Advanced Modular Helmet, Headset (Green) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Headset_Coyote` | Advanced Modular Helmet, Headset (Coyote) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Headset_AU` | Advanced Modular Helmet, Headset (A-TACS AU) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Headset_FG` | Advanced Modular Helmet, Headset (A-TACS FG) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Headset_RGR` | Advanced Modular Helmet, Headset (RGR) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Chops_Black` | Advanced Modular Helmet, Chops (Black) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Chops_Green` | Advanced Modular Helmet, Chops (Green) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Chops_Coyote` | Advanced Modular Helmet, Chops (Coyote) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Chops_AU` | Advanced Modular Helmet, Chops (A-TACS AU) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Chops_FG` | Advanced Modular Helmet, Chops (A-TACS FG) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Chops_RGR` | Advanced Modular Helmet, Chops (RGR) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Ear_Black` | Advanced Modular Helmet, Ear Protection (Black) | `Headgear_H_HelmetHBK_ear_F`
+Item | `tacs_Item_Helmet_Modular_Ear_Green` | Advanced Modular Helmet, Ear Protection (Green) | `Headgear_H_HelmetHBK_ear_F`
+Item | `tacs_Item_Helmet_Modular_Ear_Coyote` | Advanced Modular Helmet, Ear Protection (Coyote) | `Headgear_H_HelmetHBK_ear_F`
+Item | `tacs_Item_Helmet_Modular_Ear_AU` | Advanced Modular Helmet, Ear Protection (A-TACS AU) | `Headgear_H_HelmetHBK_ear_F`
+Item | `tacs_Item_Helmet_Modular_Ear_FG` | Advanced Modular Helmet, Ear Protection (A-TACS FG) | `Headgear_H_HelmetHBK_ear_F`
+Item | `tacs_Item_Helmet_Modular_Ear_RGR` | Advanced Modular Helmet, Ear Protection (RGR) | `Headgear_H_HelmetHBK_ear_F`
 Object | `tacs_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `H_Cap_headphones`
 Object | `tacs_Cap_BlackLogo` | Cap (Black) Logo | `H_Cap_red`
 Object | `tacs_Cap_TanLogo` | Cap (Tan) Logo | `H_Cap_red`
@@ -523,6 +551,30 @@ Object | `tacs_Hat_Boonie_RangerGreen` | Boonie Hat (Ranger Green) | `H_Boonieha
 Object | `tacs_Hat_Boonie_DesertMARPAT` | Boonie Hat (Desert MARPAT) | `H_Booniehat_khk`
 Object | `tacs_Hat_Boonie_Woodland` | Boonie Hat (Woodland) | `H_Booniehat_khk`
 Object | `tacs_Hat_Boonie_UCP` | Boonie Hat (UCP) | `H_Booniehat_khk`
+Object | `tacs_Helmet_Modular_Black` | Advanced Modular Helmet (Black) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_Green` | Advanced Modular Helmet (Green) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_Coyote` | Advanced Modular Helmet (Coyote) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_AU` | Advanced Modular Helmet (A-TACS AU) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_FG` | Advanced Modular Helmet (A-TACS FG) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_RGR` | Advanced Modular Helmet (RGR) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_Chops_Black` | Advanced Modular Helmet, Chops (Black) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Chops_Green` | Advanced Modular Helmet, Chops (Green) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Chops_Coyote` | Advanced Modular Helmet, Chops (Coyote) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Chops_AU` | Advanced Modular Helmet, Chops (A-TACS AU) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Chops_FG` | Advanced Modular Helmet, Chops (A-TACS FG) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Chops_RGR` | Advanced Modular Helmet, Chops (RGR) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Headset_Black` | Advanced Modular Helmet, Headset (Black) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Headset_Green` | Advanced Modular Helmet, Headset (Green) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Headset_Coyote` | Advanced Modular Helmet, Headset (Coyote) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Headset_AU` | Advanced Modular Helmet, Headset (A-TACS AU) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Headset_FG` | Advanced Modular Helmet, Headset (A-TACS FG) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Headset_RGR` | Advanced Modular Helmet, Headset (RGR) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Ear_Black` | Advanced Modular Helmet, Ear Protection (Black) | `H_HelmetHBK_ear_F`
+Object | `tacs_Helmet_Modular_Ear_Green` | Advanced Modular Helmet, Ear Protection (Green) | `H_HelmetHBK_ear_F`
+Object | `tacs_Helmet_Modular_Ear_Coyote` | Advanced Modular Helmet, Ear Protection (Coyote) | `H_HelmetHBK_ear_F`
+Object | `tacs_Helmet_Modular_Ear_AU` | Advanced Modular Helmet, Ear Protection (A-TACS AU) | `H_HelmetHBK_ear_F`
+Object | `tacs_Helmet_Modular_Ear_FG` | Advanced Modular Helmet, Ear Protection (A-TACS FG) | `H_HelmetHBK_ear_F`
+Object | `tacs_Helmet_Modular_Ear_RGR` | Advanced Modular Helmet, Ear Protection (RGR) | `H_HelmetHBK_ear_F`
 Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
@@ -628,7 +680,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 625_
+_Total: 677_
 
 **Legend:**  
 Object - Standard object  
