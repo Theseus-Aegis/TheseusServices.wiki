@@ -1,4 +1,4 @@
-_Generated on: 2021/01/16_
+_Generated on: 2021/02/03_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -7,6 +7,10 @@ Object | `tacs_Unit_Underwear_WhiteLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Underwear_BlueLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Underwear_GreenLogo` | / | `B_Soldier_base_F`
 Object | `tacs_Unit_Combat_LS_Base` | / | `B_Soldier_base_F`
+Object | `tacs_Unit_Combat_LS_ATACS_ATX` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_ATACS_AUX` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_ATACS_IX` | / | `tacs_Unit_Combat_LS_Base`
+Object | `tacs_Unit_Combat_LS_ATACS_LEX` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_BS_BP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_BS_GP_BB` | / | `tacs_Unit_Combat_LS_Base`
 Object | `tacs_Unit_Combat_LS_BS_GP_TB` | / | `tacs_Unit_Combat_LS_Base`
@@ -32,6 +36,10 @@ Object | `tacs_Unit_Combat_LS_CLBS_GP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CLRS_TP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_LS_CPS_BP_BB` | / | `tacs_Unit_Combat_LS_C_Base`
 Object | `tacs_Unit_Combat_RS_Base` | / | `B_Soldier_03_f`
+Object | `tacs_Unit_Combat_RS_ATACS_ATX` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_ATACS_AUX` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_ATACS_IX` | / | `tacs_Unit_Combat_RS_Base`
+Object | `tacs_Unit_Combat_RS_ATACS_LEX` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_BS_BP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_BS_GP_BB` | / | `tacs_Unit_Combat_RS_Base`
 Object | `tacs_Unit_Combat_RS_BS_GP_TB` | / | `tacs_Unit_Combat_RS_Base`
@@ -172,6 +180,14 @@ Object | `tacs_Underwear_BlueLogo` | / | `U_BasicBody`
 Object | `tacs_Underwear_GreenLogo` | / | `U_BasicBody`
 Object | `tacs_Uniform_Base` | / | `Uniform_Base`
 Object | `tacs_Uniform_Base_Floral` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_ATACS_ATX` | Combat Uniform Long (A-TACS A-TX) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_ATACS_AUX` | Combat Uniform Long (A-TACS AU-X) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_ATACS_IX` | Combat Uniform Long (A-TACS iX) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_LS_ATACS_LEX` | Combat Uniform Long (A-TACS LE-X) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_ATACS_ATX` | Combat Uniform Rolled (A-TACS A-TX) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_ATACS_AUX` | Combat Uniform Rolled (A-TACS AU-X) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_ATACS_IX` | Combat Uniform Rolled (A-TACS iX) | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Combat_RS_ATACS_LEX` | Combat Uniform Rolled (A-TACS LE-X) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `tacs_Uniform_Base`
 Object | `tacs_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `tacs_Uniform_Base`
@@ -302,6 +318,14 @@ Object | `tacs_Uniform_Plaid_SP_CB_BP_BB` | Polo Shirt, Shorts (Sand) | `tacs_Un
 Object | `tacs_Uniform_Plaid_SP_RO_BP_BB` | Polo Shirt, Shorts (Clan Tartan) | `tacs_Uniform_Base_Floral`
 Object | `tacs_Uniform_Plaid_SP_RT_BP_BB` | Polo Shirt, Shorts (Red) | `tacs_Uniform_Base_Floral`
 Object | `tacs_Suit_VIP` | VIP Suit | `tacs_Uniform_Base`
+Item | `tacs_Item_Uniform_Combat_LS_ATACS_ATX` | Combat Uniform Long (A-TACS A-TX) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_ATACS_AUX` | Combat Uniform Long (A-TACS AU-X) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_ATACS_IX` | Combat Uniform Long (A-TACS iX) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_LS_ATACS_LEX` | Combat Uniform Long (A-TACS LE-X) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_ATACS_ATX` | Combat Uniform Rolled (A-TACS A-TX) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_ATACS_AUX` | Combat Uniform Rolled (A-TACS AU-X) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_ATACS_IX` | Combat Uniform Rolled (A-TACS iX) | `Item_Base_F`
+Item | `tacs_Item_Uniform_Combat_RS_ATACS_LEX` | Combat Uniform Rolled (A-TACS LE-X) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_BP_BB` | Combat Uniform Long (Black, Black, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_GP_BB` | Combat Uniform Long (Black, Green, Black) | `Item_Base_F`
 Item | `tacs_Item_Uniform_Combat_LS_BS_GP_TB` | Combat Uniform Long (Black, Green, Tan) | `Item_Base_F`
@@ -686,7 +710,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 683_
+_Total: 707_
 
 **Legend:**  
 Object - Standard object  
