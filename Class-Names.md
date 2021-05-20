@@ -8,9 +8,11 @@ Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
 Object | `tacs_Box_Wearables` | [TACS] Wearables | `B_supplyCrate_F`
 Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
 Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
-Object | `tacs_Offroad_I_Black` | Offroad (Black) | `Offroad_01_unarmed_base_F`
+Object | `tacs_Offroad_Base` | / | `Offroad_01_unarmed_base_F`
+Object | `tacs_Offroad_I_Black` | Offroad (Black) | `tacs_Offroad_Base`
 Object | `tacs_Offroad_B_Black` | Offroad (Black) | `tacs_Offroad_I_Black`
-Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `Offroad_01_armed_base_F`
+Object | `tacs_Offroad_Armed_Base` | / | `Offroad_01_armed_base_F`
+Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_Armed_Base`
 Object | `tacs_Offroad_B_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_I_Armed_Black`
 Object | `tacs_Polaris_I_Black` | Polaris DAGOR (Black) | `LSV_01_unarmed_base_F`
 Object | `tacs_Polaris_B_Black` | Polaris DAGOR (Black) | `tacs_Polaris_I_Black`
@@ -277,7 +279,7 @@ Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
 Object | `tacs_M249_Holo` | / | `LMG_03_F`
 Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
-_Total: 274_
+_Total: 276_
 
 **Legend:**  
 Object - Standard object  
