@@ -1,4 +1,4 @@
-_Generated on: 2021/05/19_
+_Generated on: 2021/05/20_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -23,7 +23,65 @@ Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
 Object | `tacs_Unit_I_VIP` | VIP | `Civilian_F`
 Object | `tacs_Unit_B_VIP` | VIP | `tacs_Unit_I_VIP`
 Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
+Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrier_RGR` | Plate Carrier (RGR) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
+Item | `tacs_Item_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `Vest_Base_F`
+Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_Modular_Black` | Modular Carrier Vest (Black) | `Vest_Base_F`
+Item | `tacs_Item_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `Vest_Base_F`
 Object | `tacs_Box_Wearables` | [TACS] Wearables | `B_supplyCrate_F`
+Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
+Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
+Object | `tacs_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrier_RGR` | Plate Carrier (RGR) | `V_PlateCarrier1_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `V_PlateCarrierGL_rgr`
+Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
+Object | `tacs_Vest_Modular_Black` | Modular Carrier Vest (Black) | `V_CarrierRigKBT_01_EAF_F`
+Object | `tacs_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `tacs_Vest_Modular_Black`
+Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_RGR` | Assault Pack Expanded (RGR) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultPack_RGR` | Assault Pack (RGR) | `B_AssaultPack_Base`
+Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
+Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_RGR` | Kitbag (RGR) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Digital` | Kitbag Medic (Digital) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_MTP` | Kitbag Medic (MTP) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_RGR` | Kitbag Medic (RGR) | `B_Kitbag_Base`
+Object | `tacs_Backpack_ViperHarness_Coyote` | Viper Harness (Coyote) | `B_ViperHarness_base_F`
+Object | `tacs_Backpack_ViperHarness_Green` | Viper Harness (Green) | `B_ViperHarness_base_F`
+Object | `tacs_Backpack_ViperLightHarness_Coyote` | Viper Light Harness (Coyote) | `B_ViperLightHarness_base_F`
+Object | `tacs_Backpack_ViperLightHarness_Green` | Viper Light Harness (Green) | `B_ViperLightHarness_base_F`
+Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
+Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
+Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
 Object | `tacs_Goggles_Green` | Tactical Goggles (Green) | `G_Combat`
 Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
@@ -51,38 +109,6 @@ Object | `tacs_Polaris_I_AT_Tan` | Polaris DAGOR (Mini-Spike AT) (Tan) | `tacs_P
 Object | `tacs_Polaris_B_AT_Tan` | Polaris DAGOR (Mini-Spike AT) (Tan) | `tacs_Polaris_I_AT_Tan`
 Object | `tacs_Polaris_I_AT_Green` | Polaris DAGOR (Mini-Spike AT) (Green) | `B_T_LSV_01_AT_F`
 Object | `tacs_Polaris_B_AT_Green` | Polaris DAGOR (Mini-Spike AT) (Green) | `tacs_Polaris_I_AT_Green`
-Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_White` | Plate Carrier (White) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrier_RGR` | Plate Carrier (RGR) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `Vest_Base_F`
-Item | `tacs_Item_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `Vest_Base_F`
-Item | `tacs_Item_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_Modular_Black` | Modular Carrier Vest (Black) | `Vest_Base_F`
-Item | `tacs_Item_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `Vest_Base_F`
-Object | `tacs_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `V_PlateCarrierIA1_dgtl`
-Object | `tacs_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `V_PlateCarrierIA1_dgtl`
-Object | `tacs_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_Green` | Plate Carrier (Green) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_Coyote` | Plate Carrier (Coyote) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_Khaki` | Plate Carrier (Khaki) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_MARPAT` | Plate Carrier (MARPAT) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_White` | Plate Carrier (White) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrier_RGR` | Plate Carrier (RGR) | `V_PlateCarrier1_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_Black` | Heavy Plate Carrier (Black) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_Coyote` | Heavy Plate Carrier (Coyote) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_Green` | Heavy Plate Carrier (Green) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `V_PlateCarrierGL_rgr`
-Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
-Object | `tacs_Vest_Modular_Black` | Modular Carrier Vest (Black) | `V_CarrierRigKBT_01_EAF_F`
-Object | `tacs_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `tacs_Vest_Modular_Black`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_TanLogo` | Cap (Tan) Logo | `Headgear_Base_F`
@@ -166,32 +192,6 @@ Object | `tacs_Helmet_Modular_Ear_Coyote` | Advanced Modular Helmet, Ear Protect
 Object | `tacs_Helmet_Modular_Ear_AU` | Advanced Modular Helmet, Ear Protection (A-TACS AU) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_FG` | Advanced Modular Helmet, Ear Protection (A-TACS FG) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_RGR` | Advanced Modular Helmet, Ear Protection (RGR) | `H_HelmetHBK_ear_F`
-Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_RGR` | Assault Pack Expanded (RGR) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultPack_RGR` | Assault Pack (RGR) | `B_AssaultPack_Base`
-Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
-Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_RGR` | Kitbag (RGR) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Digital` | Kitbag Medic (Digital) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_MTP` | Kitbag Medic (MTP) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Medic_RGR` | Kitbag Medic (RGR) | `B_Kitbag_Base`
-Object | `tacs_Backpack_ViperHarness_Coyote` | Viper Harness (Coyote) | `B_ViperHarness_base_F`
-Object | `tacs_Backpack_ViperHarness_Green` | Viper Harness (Green) | `B_ViperHarness_base_F`
-Object | `tacs_Backpack_ViperLightHarness_Coyote` | Viper Light Harness (Coyote) | `B_ViperLightHarness_base_F`
-Object | `tacs_Backpack_ViperLightHarness_Green` | Viper Light Harness (Green) | `B_ViperLightHarness_base_F`
-Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
-Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
-Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Item | `tacs_Item_MX_BlackCamo` | MX (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `Weapon_Base_F`
@@ -223,28 +223,10 @@ Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
 Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
-Object | `tacs_C130J_I_Theseus` | / | `CUP_B_C130J_USMC`
-Object | `tacs_C130J_B_Theseus` | / | `tacs_C130J_I_Theseus`
-Object | `tacs_BWA3_I_Eagle_Fleck` | Eagle IV (Flecktarn) | `BWA3_Eagle_Fleck`
-Object | `tacs_BWA3_B_Eagle_Fleck` | Eagle IV (Flecktarn) | `tacs_BWA3_I_Eagle_Fleck`
-Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `BWA3_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_B_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `tacs_BWA3_I_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_I_Eagle_Tropen` | Eagle IV (Tropentarn) | `BWA3_Eagle_Tropen`
-Object | `tacs_BWA3_B_Eagle_Tropen` | Eagle IV (Tropentarn) | `tacs_BWA3_I_Eagle_Tropen`
-Object | `tacs_BWA3_I_Eagle_FLW100_Tropen` | Eagle IV (FLW100) (Tropentarn) | `BWA3_Eagle_FLW100_Tropen`
-Object | `tacs_BWA3_B_Eagle_FLW100_Tropen` | Eagle IV (FLW100) (Tropentarn) | `tacs_BWA3_I_Eagle_FLW100_Tropen`
-Object | `tacs_BWA3_I_Eagle_Black` | Eagle IV (Black) | `BWA3_Eagle_Fleck`
-Object | `tacs_BWA3_B_Eagle_Black` | Eagle IV (Black) | `tacs_BWA3_I_Eagle_Black`
-Object | `tacs_BWA3_I_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `BWA3_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_B_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `tacs_BWA3_I_Eagle_FLW100_Black`
-Object | `tacs_BWA3_I_Eagle_Green` | Eagle IV (Green) | `BWA3_Eagle_Fleck`
-Object | `tacs_BWA3_B_Eagle_Green` | Eagle IV (Green) | `tacs_BWA3_I_Eagle_Green`
-Object | `tacs_BWA3_I_Eagle_FLW100_Green` | Eagle IV (FLW 100) (Green) | `BWA3_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_B_Eagle_FLW100_Green` | Eagle IV (FLW 100) (Green) | `tacs_BWA3_I_Eagle_FLW100_Green`
-Object | `tacs_BWA3_I_Eagle_Tan` | Eagle IV (Tan) | `BWA3_Eagle_Fleck`
-Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
-Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
-Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
+Object | `tacs_MXM_Black_HAMR` | / | `arifle_MXM_Black_F`
+Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
+Object | `tacs_M249_Holo` | / | `LMG_03_F`
+Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 Object | `tacs_Arcadian_Base` | / | `CUP_SUV_Unarmed_Base`
 Object | `tacs_Arcadian_I_Black` | / | `tacs_Arcadian_Base`
 Object | `tacs_Arcadian_B_Black` | / | `tacs_Arcadian_I_Black`
@@ -272,10 +254,28 @@ Object | `tacs_MELB_I_H6M_Black` | OH-6M (Black) | `MELB_H6M`
 Object | `tacs_MELB_B_H6M_Black` | OH-6M (Black) | `tacs_MELB_I_H6M_Black`
 Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
-Object | `tacs_MXM_Black_HAMR` | / | `arifle_MXM_Black_F`
-Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
-Object | `tacs_M249_Holo` | / | `LMG_03_F`
-Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
+Object | `tacs_C130J_I_Theseus` | / | `CUP_B_C130J_USMC`
+Object | `tacs_C130J_B_Theseus` | / | `tacs_C130J_I_Theseus`
+Object | `tacs_BWA3_I_Eagle_Fleck` | Eagle IV (Flecktarn) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Fleck` | Eagle IV (Flecktarn) | `tacs_BWA3_I_Eagle_Fleck`
+Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `tacs_BWA3_I_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_I_Eagle_Tropen` | Eagle IV (Tropentarn) | `BWA3_Eagle_Tropen`
+Object | `tacs_BWA3_B_Eagle_Tropen` | Eagle IV (Tropentarn) | `tacs_BWA3_I_Eagle_Tropen`
+Object | `tacs_BWA3_I_Eagle_FLW100_Tropen` | Eagle IV (FLW100) (Tropentarn) | `BWA3_Eagle_FLW100_Tropen`
+Object | `tacs_BWA3_B_Eagle_FLW100_Tropen` | Eagle IV (FLW100) (Tropentarn) | `tacs_BWA3_I_Eagle_FLW100_Tropen`
+Object | `tacs_BWA3_I_Eagle_Black` | Eagle IV (Black) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Black` | Eagle IV (Black) | `tacs_BWA3_I_Eagle_Black`
+Object | `tacs_BWA3_I_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Black` | Eagle IV (FLW 100) (Black) | `tacs_BWA3_I_Eagle_FLW100_Black`
+Object | `tacs_BWA3_I_Eagle_Green` | Eagle IV (Green) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Green` | Eagle IV (Green) | `tacs_BWA3_I_Eagle_Green`
+Object | `tacs_BWA3_I_Eagle_FLW100_Green` | Eagle IV (FLW 100) (Green) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Green` | Eagle IV (FLW 100) (Green) | `tacs_BWA3_I_Eagle_FLW100_Green`
+Object | `tacs_BWA3_I_Eagle_Tan` | Eagle IV (Tan) | `BWA3_Eagle_Fleck`
+Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
+Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
+Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
 
 _Total: 274_
 
