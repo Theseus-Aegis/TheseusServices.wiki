@@ -1,4 +1,4 @@
-_Generated on: 2021/06/11_
+_Generated on: 2021/06/14_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -85,35 +85,6 @@ Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Bac
 Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
 Object | `tacs_Goggles_Green` | Tactical Goggles (Green) | `G_Combat`
 Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
-Object | `tacs_Heli_I_MH6_Blue` | MH-6 Little Bird (Blue) | `B_Heli_Light_01_F`
-Object | `tacs_Heli_B_MH6_Blue` | MH-6 Little Bird (Blue) | `tacs_Heli_I_MH6_Blue`
-Object | `tacs_Offroad_Base` | / | `Offroad_01_unarmed_base_F`
-Object | `tacs_Offroad_I_Black` | Offroad (Black) | `tacs_Offroad_Base`
-Object | `tacs_Offroad_B_Black` | Offroad (Black) | `tacs_Offroad_I_Black`
-Object | `tacs_Offroad_Armed_Base` | / | `Offroad_01_armed_base_F`
-Object | `tacs_Offroad_I_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_Armed_Base`
-Object | `tacs_Offroad_B_Armed_Black` | Offroad Armed (Black) | `tacs_Offroad_I_Armed_Black`
-Object | `tacs_Polaris_Base` | / | `LSV_01_unarmed_base_F`
-Object | `tacs_Polaris_I_Black` | Polaris DAGOR (Black) | `tacs_Polaris_Base`
-Object | `tacs_Polaris_B_Black` | Polaris DAGOR (Black) | `tacs_Polaris_I_Black`
-Object | `tacs_Polaris_I_Tan` | Polaris DAGOR (Tan) | `tacs_Polaris_I_Black`
-Object | `tacs_Polaris_B_Tan` | Polaris DAGOR (Tan) | `tacs_Polaris_I_Tan`
-Object | `tacs_Polaris_I_Green` | Polaris DAGOR (Green) | `tacs_Polaris_I_Black`
-Object | `tacs_Polaris_B_Green` | Polaris DAGOR (Green) | `tacs_Polaris_I_Green`
-Object | `tacs_Polaris_Armed_Base` | / | `LSV_01_armed_base_F`
-Object | `tacs_Polaris_I_Armed_Black` | Polaris DAGOR (XM312) (Black) | `tacs_Polaris_Armed_Base`
-Object | `tacs_Polaris_B_Armed_Black` | Polaris DAGOR (XM312) (Black) | `tacs_Polaris_I_Armed_Black`
-Object | `tacs_Polaris_I_Armed_Tan` | Polaris DAGOR (XM312) (Tan) | `tacs_Polaris_I_Armed_Black`
-Object | `tacs_Polaris_B_Armed_Tan` | Polaris DAGOR (XM312) (Tan) | `tacs_Polaris_I_Armed_Tan`
-Object | `tacs_Polaris_I_Armed_Green` | Polaris DAGOR (XM312) (Green) | `tacs_Polaris_I_Armed_Black`
-Object | `tacs_Polaris_B_Armed_Green` | Polaris DAGOR (XM312) (Green) | `tacs_Polaris_I_Armed_Green`
-Object | `tacs_Polaris_AT_Base` | / | `LSV_01_AT_base_F`
-Object | `tacs_Polaris_I_AT_Black` | Polaris DAGOR (Mini-Spike AT) (Black) | `tacs_Polaris_AT_Base`
-Object | `tacs_Polaris_B_AT_Black` | Polaris DAGOR (Mini-Spike AT) (Black) | `tacs_Polaris_I_AT_Black`
-Object | `tacs_Polaris_I_AT_Tan` | Polaris DAGOR (Mini-Spike AT) (Tan) | `tacs_Polaris_I_AT_Black`
-Object | `tacs_Polaris_B_AT_Tan` | Polaris DAGOR (Mini-Spike AT) (Tan) | `tacs_Polaris_I_AT_Tan`
-Object | `tacs_Polaris_I_AT_Green` | Polaris DAGOR (Mini-Spike AT) (Green) | `tacs_Polaris_I_AT_Black`
-Object | `tacs_Polaris_B_AT_Green` | Polaris DAGOR (Mini-Spike AT) (Green) | `tacs_Polaris_I_AT_Green`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_TanLogo` | Cap (Tan) Logo | `Headgear_Base_F`
@@ -282,7 +253,7 @@ Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
 Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
 Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
 
-_Total: 279_
+_Total: 250_
 
 **Legend:**  
 Object - Standard object  
