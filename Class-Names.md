@@ -1,28 +1,7 @@
-_Generated on: 2022/06/13_
+_Generated on: 2022/08/06_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
-Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
-Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_TP_BS_TP_TB`
-Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
-Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Combat_LS_BS_TP_TB`
-Object | `tacs_Unit_B_Contractor` | Contractor | `tacs_Unit_I_Contractor`
-Object | `tacs_Unit_I_Contractor_GL` | Contractor (GL) | `tacs_Unit_Combat_LS_BS_TP_TB`
-Object | `tacs_Unit_B_Contractor_GL` | Contractor (GL) | `tacs_Unit_I_Contractor_GL`
-Object | `tacs_Unit_I_Engineer` | Engineer | `tacs_Unit_Combat_RS_GS_BP_BB`
-Object | `tacs_Unit_B_Engineer` | Engineer | `tacs_Unit_I_Engineer`
-Object | `tacs_Unit_I_Medic` | Medic | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_Medic` | Medic | `tacs_Unit_I_Medic`
-Object | `tacs_Unit_I_Specialist` | Machine Gunner | `tacs_Unit_Combat_RS_GS_BP_BB`
-Object | `tacs_Unit_B_Specialist` | Machine Gunner | `tacs_Unit_I_Specialist`
-Object | `tacs_Unit_I_TeamLeader` | Team Leader | `tacs_Unit_Combat_RS_BS_TP_BB`
-Object | `tacs_Unit_B_TeamLeader` | Team Leader | `tacs_Unit_I_TeamLeader`
-Object | `tacs_Unit_I_Marksman` | Marksman | `tacs_Unit_Garment_RS_GS_GP_BB`
-Object | `tacs_Unit_B_Marksman` | Marksman | `tacs_Unit_I_Marksman`
-Object | `tacs_Unit_I_PilotHeli` | Helicopter Pilot | `tacs_Unit_Combat_RS_BS_GP_BB`
-Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
-Object | `tacs_Unit_I_VIP` | VIP | `Civilian_F`
-Object | `tacs_Unit_B_VIP` | VIP | `tacs_Unit_I_VIP`
 Item | `tacs_Item_Vest_PlateCarrierFull_Black` | Plate Carrier Full (Black) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrierFull_Green` | Plate Carrier Full (Green) | `Vest_Base_F`
 Item | `tacs_Item_Vest_PlateCarrier_Black` | Plate Carrier (Black) | `Vest_Base_F`
@@ -56,48 +35,6 @@ Object | `tacs_Vest_PlateCarrierHeavy_White` | Heavy Plate Carrier (White) | `V_
 Object | `tacs_Vest_Tactical_DarkBlack` | Tactical Vest (Dark Black) | `V_TacVest_khk`
 Object | `tacs_Vest_Modular_Black` | Modular Carrier Vest (Black) | `V_CarrierRigKBT_01_EAF_F`
 Object | `tacs_Vest_Modular_Coyote` | Modular Carrier Vest (Coyote) | `tacs_Vest_Modular_Black`
-Object | `tacs_Arcadian_I_Black` | / | `tacs_Arcadian_Unarmed_Base`
-Object | `tacs_Arcadian_B_Black` | / | `tacs_Arcadian_I_Black`
-Object | `tacs_Arcadian_I_Tan` | / | `tacs_Arcadian_Unarmed_Base`
-Object | `tacs_Arcadian_B_Tan` | / | `tacs_Arcadian_I_Tan`
-Object | `tacs_Arcadian_I_Green` | / | `tacs_Arcadian_Unarmed_Base`
-Object | `tacs_Arcadian_B_Green` | / | `tacs_Arcadian_I_Green`
-Object | `tacs_Arcadian_I_Grey` | / | `tacs_Arcadian_Unarmed_Base`
-Object | `tacs_Arcadian_B_Grey` | / | `tacs_Arcadian_I_Grey`
-Object | `tacs_Arcadian_Armed_I_Black` | / | `tacs_Arcadian_Armed_Base`
-Object | `tacs_Arcadian_Armed_B_Black` | / | `tacs_Arcadian_Armed_I_Black`
-Object | `tacs_Arcadian_Armed_I_Tan` | / | `tacs_Arcadian_Armed_Base`
-Object | `tacs_Arcadian_Armed_B_Tan` | / | `tacs_Arcadian_Armed_I_Tan`
-Object | `tacs_Arcadian_Armed_I_Green` | / | `tacs_Arcadian_Armed_Base`
-Object | `tacs_Arcadian_Armed_B_Green` | / | `tacs_Arcadian_Armed_I_Green`
-Object | `tacs_Arcadian_Armed_I_Grey` | / | `tacs_Arcadian_Armed_Base`
-Object | `tacs_Arcadian_Armed_B_Grey` | / | `tacs_Arcadian_Armed_I_Grey`
-Object | `tacs_LMG_Minigun_SUV` | / | `LMG_Minigun_Transport`
-Item | `tacs_Item_MX_BlackCamo` | MX (Black Camo) | `Weapon_Base_F`
-Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `Weapon_Base_F`
-Item | `tacs_Item_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `Weapon_Base_F`
-Item | `tacs_Item_Mk20_Black_F` | F2000 (Theseus Black) | `Weapon_Base_F`
-Item | `tacs_Item_MK20C_Black_F` | / | `Weapon_Base_F`
-Item | `tacs_Item_MK20_EGLM_Black_F` | / | `Weapon_Base_F`
-Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
-Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
-Item | `tacs_Item_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `Launcher_Base_F`
-Item | `tacs_Item_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `Launcher_Base_F`
-Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
-Object | `tacs_MX_BlackCamo` | MX (Black Camo) | `arifle_MX_Black_F`
-Object | `tacs_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `arifle_MX_GL_Black_F`
-Object | `tacs_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `srifle_EBR_F`
-Object | `tacs_Mk20_Black_F` | F2000 (Theseus Black) | `arifle_Mk20_plain_F`
-Object | `tacs_MK20C_Black_F` | / | `arifle_Mk20C_plain_F`
-Object | `tacs_MK20_EGLM_Black_F` | / | `arifle_Mk20_GL_plain_F`
-Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
-Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
-Object | `tacs_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `launch_MRAWS_green_F`
-Object | `tacs_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `launch_MRAWS_green_rail_F`
-Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
-Object | `tacs_MX_BlackCamo_ACO` | / | `tacs_MX_BlackCamo`
-Object | `tacs_MX_GL_BlackCamo_ACO` | / | `tacs_MX_GL_BlackCamo`
-Object | `tacs_30Rnd_65x39_caseless_BlackCamo_mag` | 30Rnd 6.5mm Magazine (Black Camo) | `30Rnd_65x39_caseless_mag`
 Object | `tacs_Backpack_AssaultExpanded_Black` | Assault Pack Expanded (Black) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
@@ -124,9 +61,52 @@ Object | `tacs_Backpack_ViperLightHarness_Green` | Viper Light Harness (Green) |
 Object | `tacs_Backpack_AssaultExpanded_Green_ExplosivesTechnician_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
 Object | `tacs_Backpack_Kitbag_DarkBlack_Medic_Filled` | / | `tacs_Backpack_Kitbag_DarkBlack`
 Object | `tacs_Backpack_AssaultExpanded_Green_Specialist_Filled` | / | `tacs_Backpack_AssaultExpanded_Green`
-Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
-Object | `tacs_Goggles_Green` | Tactical Goggles (Green) | `G_Combat`
-Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
+Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
+Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_TP_BS_TP_TB`
+Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
+Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Combat_LS_BS_TP_TB`
+Object | `tacs_Unit_B_Contractor` | Contractor | `tacs_Unit_I_Contractor`
+Object | `tacs_Unit_I_Contractor_GL` | Contractor (GL) | `tacs_Unit_Combat_LS_BS_TP_TB`
+Object | `tacs_Unit_B_Contractor_GL` | Contractor (GL) | `tacs_Unit_I_Contractor_GL`
+Object | `tacs_Unit_I_Engineer` | Engineer | `tacs_Unit_Combat_RS_GS_BP_BB`
+Object | `tacs_Unit_B_Engineer` | Engineer | `tacs_Unit_I_Engineer`
+Object | `tacs_Unit_I_Medic` | Medic | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_B_Medic` | Medic | `tacs_Unit_I_Medic`
+Object | `tacs_Unit_I_Specialist` | Machine Gunner | `tacs_Unit_Combat_RS_GS_BP_BB`
+Object | `tacs_Unit_B_Specialist` | Machine Gunner | `tacs_Unit_I_Specialist`
+Object | `tacs_Unit_I_TeamLeader` | Team Leader | `tacs_Unit_Combat_RS_BS_TP_BB`
+Object | `tacs_Unit_B_TeamLeader` | Team Leader | `tacs_Unit_I_TeamLeader`
+Object | `tacs_Unit_I_Marksman` | Marksman | `tacs_Unit_Garment_RS_GS_GP_BB`
+Object | `tacs_Unit_B_Marksman` | Marksman | `tacs_Unit_I_Marksman`
+Object | `tacs_Unit_I_PilotHeli` | Helicopter Pilot | `tacs_Unit_Combat_RS_BS_GP_BB`
+Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
+Object | `tacs_Unit_I_VIP` | VIP | `Civilian_F`
+Object | `tacs_Unit_B_VIP` | VIP | `tacs_Unit_I_VIP`
+Object | `tacs_30Rnd_65x39_caseless_BlackCamo_mag` | 30Rnd 6.5mm Magazine (Black Camo) | `30Rnd_65x39_caseless_mag`
+Item | `tacs_Item_MX_BlackCamo` | MX (Black Camo) | `Weapon_Base_F`
+Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `Weapon_Base_F`
+Item | `tacs_Item_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `Weapon_Base_F`
+Item | `tacs_Item_Mk20_Black_F` | F2000 (Theseus Black) | `Weapon_Base_F`
+Item | `tacs_Item_MK20C_Black_F` | / | `Weapon_Base_F`
+Item | `tacs_Item_MK20_EGLM_Black_F` | / | `Weapon_Base_F`
+Item | `tacs_Item_Walther_P99` | Walther P99 | `Pistol_Base_F`
+Item | `tacs_Item_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Item_Walther_P99`
+Item | `tacs_Item_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `Launcher_Base_F`
+Item | `tacs_Item_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `Launcher_Base_F`
+Object | `tacs_Box_Weapons` | [TACS] Weapons | `Box_NATO_Wps_F`
+Object | `tacs_MX_BlackCamo` | MX (Black Camo) | `arifle_MX_Black_F`
+Object | `tacs_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `arifle_MX_GL_Black_F`
+Object | `tacs_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `srifle_EBR_F`
+Object | `tacs_Mk20_Black_F` | F2000 (Theseus Black) | `arifle_Mk20_plain_F`
+Object | `tacs_MK20C_Black_F` | / | `arifle_Mk20C_plain_F`
+Object | `tacs_MK20_EGLM_Black_F` | / | `arifle_Mk20_GL_plain_F`
+Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
+Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
+Object | `tacs_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `launch_MRAWS_green_F`
+Object | `tacs_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `launch_MRAWS_green_rail_F`
+Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
+Object | `tacs_MX_BlackCamo_ACO` | / | `tacs_MX_BlackCamo`
+Object | `tacs_MX_GL_BlackCamo_ACO` | / | `tacs_MX_GL_BlackCamo`
 Item | `tacs_Item_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_BlackLogo` | Cap (Black) Logo | `Headgear_Base_F`
 Item | `tacs_Item_Cap_TanLogo` | Cap (Tan) Logo | `Headgear_Base_F`
@@ -210,12 +190,26 @@ Object | `tacs_Helmet_Modular_Ear_Coyote` | Advanced Modular Helmet, Ear Protect
 Object | `tacs_Helmet_Modular_Ear_AU` | Advanced Modular Helmet, Ear Protection (A-TACS AU) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_FG` | Advanced Modular Helmet, Ear Protection (A-TACS FG) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_RGR` | Advanced Modular Helmet, Ear Protection (RGR) | `H_HelmetHBK_ear_F`
-Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
-Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
-Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
-Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
-Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
-Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
+Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
+Object | `tacs_Goggles_Green` | Tactical Goggles (Green) | `G_Combat`
+Object | `tacs_Goggles_Tan` | Tactical Goggles (Tan) | `G_Combat`
+Object | `tacs_Arcadian_I_Black` | / | `tacs_Arcadian_Unarmed_Base`
+Object | `tacs_Arcadian_B_Black` | / | `tacs_Arcadian_I_Black`
+Object | `tacs_Arcadian_I_Tan` | / | `tacs_Arcadian_Unarmed_Base`
+Object | `tacs_Arcadian_B_Tan` | / | `tacs_Arcadian_I_Tan`
+Object | `tacs_Arcadian_I_Green` | / | `tacs_Arcadian_Unarmed_Base`
+Object | `tacs_Arcadian_B_Green` | / | `tacs_Arcadian_I_Green`
+Object | `tacs_Arcadian_I_Grey` | / | `tacs_Arcadian_Unarmed_Base`
+Object | `tacs_Arcadian_B_Grey` | / | `tacs_Arcadian_I_Grey`
+Object | `tacs_Arcadian_Armed_I_Black` | / | `tacs_Arcadian_Armed_Base`
+Object | `tacs_Arcadian_Armed_B_Black` | / | `tacs_Arcadian_Armed_I_Black`
+Object | `tacs_Arcadian_Armed_I_Tan` | / | `tacs_Arcadian_Armed_Base`
+Object | `tacs_Arcadian_Armed_B_Tan` | / | `tacs_Arcadian_Armed_I_Tan`
+Object | `tacs_Arcadian_Armed_I_Green` | / | `tacs_Arcadian_Armed_Base`
+Object | `tacs_Arcadian_Armed_B_Green` | / | `tacs_Arcadian_Armed_I_Green`
+Object | `tacs_Arcadian_Armed_I_Grey` | / | `tacs_Arcadian_Armed_Base`
+Object | `tacs_Arcadian_Armed_B_Grey` | / | `tacs_Arcadian_Armed_I_Grey`
+Object | `tacs_LMG_Minigun_SUV` | / | `LMG_Minigun_Transport`
 Object | `tacs_MELB_I_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `MELB_AH6M_H`
 Object | `tacs_MELB_B_AH6M_H_Theseus_Black` | AH-6M-H Little Bird (Theseus Black) | `tacs_MELB_I_AH6M_H_Theseus_Black`
 Object | `tacs_MELB_I_AH6M_L_Theseus_Black` | AH-6M-L Little Bird (Theseus Black) | `MELB_AH6M_L`
@@ -238,6 +232,16 @@ Object | `tacs_MELB_I_MH6M_Black` | MH-6M Little Bird (Black) | `MELB_MH6M`
 Object | `tacs_MELB_B_MH6M_Black` | MH-6M Little Bird (Black) | `tacs_MELB_I_MH6M_Black`
 Object | `tacs_C130J_I_Theseus` | / | `CUP_B_C130J_USMC`
 Object | `tacs_C130J_B_Theseus` | / | `tacs_C130J_I_Theseus`
+Object | `tacs_MXM_Black_HAMR` | / | `arifle_MXM_Black_F`
+Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
+Object | `tacs_M249_Holo` | / | `LMG_03_F`
+Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
+Object | `tacs_rhs_MP7A2_xps3_grip3` | / | `rhsusf_weap_MP7A2_grip3`
+Object | `tacs_rhs_m4_mstock_xps3_grip2_m952v` | / | `rhs_weap_m4_mstock`
+Object | `tacs_rhs_m4_pmag_acog_grip1_m952v` | / | `rhs_weap_m4_pmag_grip3`
+Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
+Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
+Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 Object | `tacs_BWA3_I_Eagle_Fleck` | Eagle IV (Flecktarn) | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Fleck` | Eagle IV (Flecktarn) | `tacs_BWA3_I_Eagle_Fleck`
 Object | `tacs_BWA3_I_Eagle_FLW100_Fleck` | Eagle IV (FLW100) (Flecktarn) | `BWA3_Eagle_FLW100_Fleck`
@@ -258,10 +262,6 @@ Object | `tacs_BWA3_I_Eagle_Tan` | Eagle IV (Tan) | `BWA3_Eagle_Fleck`
 Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
 Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
 Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
-Object | `tacs_MXM_Black_HAMR` | / | `arifle_MXM_Black_F`
-Object | `tacs_HK416_GL_Black_HAMR` | / | `arifle_SPAR_01_GL_blk_F`
-Object | `tacs_M249_Holo` | / | `LMG_03_F`
-Object | `tacs_HK416_Black_Holo` | / | `arifle_SPAR_01_blk_F`
 
 _Total: 260_
 
