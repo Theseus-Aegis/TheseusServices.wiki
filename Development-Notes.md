@@ -1,9 +1,13 @@
 Notes for building Theseus Services and other tools usage.
 
+<details>
+  <summary>Deprecated Mikero Release Build command line</summary>
+
 [Release Build](../blob/master/tools/make.py) command line:
 ```
 $ make.py version increment_build <other-increment-args> force checkexternal release
 ```
+</details>
 
 [ImageMagick](http://www.imagemagick.org) [Eden Editor Asset Previews](https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews) batch conversion:
 ```
