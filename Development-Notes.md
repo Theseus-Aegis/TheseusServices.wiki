@@ -22,4 +22,4 @@ Make sure color grading is equivalent to Vanilla Editor Asset Previews!
 - Follow [https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews](https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews)
 - **Sampling 100%**
 - Depth of Field to `1` or higher
-- Ambient Occlusion on (Strong)
+- Ambient Occlusion on (Strong/Hard)
