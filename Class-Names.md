@@ -232,6 +232,8 @@ Object | `tacs_MK20C_Black_F` | / | `arifle_Mk20C_plain_F`
 Object | `tacs_MK20_EGLM_Black_F` | / | `arifle_Mk20_GL_plain_F`
 Object | `tacs_Walther_P99` | Walther P99 | `hgun_P07_F`
 Object | `tacs_Walther_P99_Tan` | Walther P99 (Tan) | `tacs_Walther_P99`
+Object | `tacs_FNX_45_Black` | FNX-45 Tactical (Black) | `hgun_Pistol_heavy_01_F`
+Object | `tacs_FNX_45_Stainless` | FNX-45 Tactical (Stainless) | `hgun_Pistol_heavy_01_F`
 Object | `tacs_MRAWS_Black_F` | MAAWS Mk4 Mod 1 (Black) | `launch_MRAWS_green_F`
 Object | `tacs_MRAWS_Black_Rail_F` | MAAWS Mk4 Mod 0 (Black) | `launch_MRAWS_green_rail_F`
 Object | `tacs_MX_BlackCamo_MRCO` | / | `tacs_MX_BlackCamo`
@@ -271,7 +273,7 @@ Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
 Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
 Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
 
-_Total: 268_
+_Total: 270_
 
 **Legend:**  
 Object - Standard object  
