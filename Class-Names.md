@@ -188,15 +188,15 @@ Object | `tacs_Backpack_AssaultExpanded_Green` | Assault Pack Expanded (Green) L
 Object | `tacs_Backpack_AssaultExpanded_Tan` | Assault Pack Expanded (Tan) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_White` | Assault Pack Expanded (White) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultExpanded_RGR` | Assault Pack Expanded (RGR) Logo | `B_AssaultPack_Kerry`
-Object | `tacs_Backpack_AssaultExpanded_Grey` | Assault Pack Expanded (Grey) Logo | `B_AssaultPack_Kerry`
+Object | `tacs_Backpack_AssaultExpanded_Grey` | Assault Pack Expanded (Grijs) Logo | `B_AssaultPack_Kerry`
 Object | `tacs_Backpack_AssaultPack_RGR` | Assault Pack (RGR) | `B_AssaultPack_Base`
-Object | `tacs_Backpack_AssaultPack_Grey` | Assault Pack (Grey) | `B_AssaultPack_Base`
+Object | `tacs_Backpack_AssaultPack_Grey` | Assault Pack (Grijs) | `B_AssaultPack_Base`
 Object | `tacs_Backpack_Carryall_DarkBlack` | Carryall Backpack (Dark Black) | `B_Carryall_Base`
 Object | `tacs_Backpack_Carryall_White` | Carryall Backpack (White) | `B_Carryall_Base`
 Object | `tacs_Backpack_Kitbag_DarkBlack` | Kitbag (Dark Black) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_White` | Kitbag (White) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_RGR` | Kitbag (RGR) | `B_Kitbag_Base`
-Object | `tacs_Backpack_Kitbag_Grey` | Kitbag (Grey) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Grey` | Kitbag (Grijs) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_White` | Kitbag Medic (White) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Black` | Kitbag Medic (Black) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Coyote` | Kitbag Medic (Coyote) | `B_Kitbag_Base`
