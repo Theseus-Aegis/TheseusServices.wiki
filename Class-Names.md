@@ -1,4 +1,4 @@
-_Generated on: 2024/03/25_
+_Generated on: 2024/04/01_
 
 Type | Class Name | In-Game Name | Inherits From
 ---- | ---------- | ------------ | -------------
@@ -178,6 +178,153 @@ Object | `tacs_Unit_B_PilotHeli` | Helicopter Pilot | `tacs_Unit_I_PilotHeli`
 Object | `tacs_Unit_I_VIP` | VIP | `Civilian_F`
 Object | `tacs_Unit_B_VIP` | VIP | `tacs_Unit_I_VIP`
 Object | `tacs_Box_Uniforms` | [TACS] Uniforms | `B_supplyCrate_F`
+Object | `tacs_Unit_Long_Black` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Earth` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Pattern_Foliage` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Black` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Black2` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Buffalo` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Buffalo2` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Earth` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Earth2` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Earth3` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Foliage` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Foliage2` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Foliage3` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_MacMillan_Ancient` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Melville_2_Black_Lines` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_MacMillan_Hunting_Ancient` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_MacMillan_Dress` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Melville` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Black_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Earth_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Foliage_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Pattern_Foliage_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Black_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Black2_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Buffalo_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Buffalo2_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Earth_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Earth2_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Earth3_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Foliage_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Foliage2_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Foliage3_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_MacMillan_Ancient_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Melville_2_Black_Lines_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_MacMillan_Hunting_Ancient_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_MacMillan_Dress_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Long_Plaid_Melville_Kneepads` | / | `CUP_I_PMC_Soldier_42`
+Object | `tacs_Unit_Rolled_Black` | / | `tacs_Unit_Long_Black`
+Object | `tacs_Unit_Rolled_Earth` | / | `tacs_Unit_Long_Earth`
+Object | `tacs_Unit_Rolled_Pattern_Foliage` | / | `tacs_Unit_Long_Pattern_Foliage`
+Object | `tacs_Unit_Rolled_Plaid_Black` | / | `tacs_Unit_Long_Plaid_Black`
+Object | `tacs_Unit_Rolled_Plaid_Black2` | / | `tacs_Unit_Long_Plaid_Black2`
+Object | `tacs_Unit_Rolled_Plaid_Buffalo` | / | `tacs_Unit_Long_Plaid_Buffalo`
+Object | `tacs_Unit_Rolled_Plaid_Buffalo2` | / | `tacs_Unit_Long_Plaid_Buffalo2`
+Object | `tacs_Unit_Rolled_Plaid_Earth` | / | `tacs_Unit_Long_Plaid_Earth`
+Object | `tacs_Unit_Rolled_Plaid_Earth2` | / | `tacs_Unit_Long_Plaid_Earth2`
+Object | `tacs_Unit_Rolled_Plaid_Earth3` | / | `tacs_Unit_Long_Plaid_Earth3`
+Object | `tacs_Unit_Rolled_Plaid_Foliage` | / | `tacs_Unit_Long_Plaid_Foliage`
+Object | `tacs_Unit_Rolled_Plaid_Foliage2` | / | `tacs_Unit_Long_Plaid_Foliage2`
+Object | `tacs_Unit_Rolled_Plaid_Foliage3` | / | `tacs_Unit_Long_Plaid_Foliage3`
+Object | `tacs_Unit_Rolled_Plaid_MacMillan_Ancient` | / | `tacs_Unit_Long_Plaid_MacMillan_Ancient`
+Object | `tacs_Unit_Rolled_Plaid_Melville_2_Black_Lines` | / | `tacs_Unit_Long_Plaid_Melville_2_Black_Lines`
+Object | `tacs_Unit_Rolled_Plaid_MacMillan_Hunting_Ancient` | / | `tacs_Unit_Long_Plaid_MacMillan_Hunting_Ancient`
+Object | `tacs_Unit_Rolled_Plaid_MacMillan_Dress` | / | `tacs_Unit_Long_Plaid_MacMillan_Dress`
+Object | `tacs_Unit_Rolled_Plaid_Melville` | / | `tacs_Unit_Long_Plaid_Melville`
+Object | `tacs_Unit_Rolled_Black_Kneepads` | / | `tacs_Unit_Rolled_Black`
+Object | `tacs_Unit_Rolled_Earth_Kneepads` | / | `tacs_Unit_Rolled_Earth`
+Object | `tacs_Unit_Rolled_Pattern_Foliage_Kneepads` | / | `tacs_Unit_Rolled_Pattern_Foliage`
+Object | `tacs_Unit_Rolled_Plaid_Black_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Black`
+Object | `tacs_Unit_Rolled_Plaid_Black2_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Black2`
+Object | `tacs_Unit_Rolled_Plaid_Buffalo_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Buffalo`
+Object | `tacs_Unit_Rolled_Plaid_Buffalo2_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Buffalo2`
+Object | `tacs_Unit_Rolled_Plaid_Earth_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Earth`
+Object | `tacs_Unit_Rolled_Plaid_Earth2_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Earth2`
+Object | `tacs_Unit_Rolled_Plaid_Earth3_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Earth3`
+Object | `tacs_Unit_Rolled_Plaid_Foliage_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Foliage`
+Object | `tacs_Unit_Rolled_Plaid_Foliage2_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Foliage2`
+Object | `tacs_Unit_Rolled_Plaid_Foliage3_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Foliage3`
+Object | `tacs_Unit_Rolled_Plaid_MacMillan_Ancient_Kneepads` | / | `tacs_Unit_Rolled_Plaid_MacMillan_Ancient`
+Object | `tacs_Unit_Rolled_Plaid_Melville_2_Black_Lines_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Melville_2_Black_Lines`
+Object | `tacs_Unit_Rolled_Plaid_MacMillan_Hunting_Ancient_Kneepads` | / | `tacs_Unit_Rolled_Plaid_MacMillan_Hunting_Ancient`
+Object | `tacs_Unit_Rolled_Plaid_MacMillan_Dress_Kneepads` | / | `tacs_Unit_Rolled_Plaid_MacMillan_Dress`
+Object | `tacs_Unit_Rolled_Plaid_Melville_Kneepads` | / | `tacs_Unit_Rolled_Plaid_Melville`
+Object | `tacs_Uniform_Base` | / | `Uniform_Base`
+Object | `tacs_Uniform_Long_Black` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Earth` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Pattern_Foliage` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Black` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Black2` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Buffalo` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Buffalo2` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Earth` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Earth2` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Earth3` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Foliage` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Foliage2` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Foliage3` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_MacMillan_Ancient` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Melville_2_Black_Lines` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_MacMillan_Hunting_Ancient` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_MacMillan_Dress` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Plaid_Melville` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Black_Kneepads` | / | `tacs_Uniform_Long_Black`
+Object | `tacs_Uniform_Long_Earth_Kneepads` | / | `tacs_Uniform_Long_Earth`
+Object | `tacs_Uniform_Long_Foliage_Kneepads` | / | `tacs_Uniform_Base`
+Object | `tacs_Uniform_Long_Pattern_Foliage_Kneepads` | / | `tacs_Uniform_Long_Pattern_Foliage`
+Object | `tacs_Uniform_Long_Plaid_Black_Kneepads` | / | `tacs_Uniform_Long_Plaid_Black`
+Object | `tacs_Uniform_Long_Plaid_Black2_Kneepads` | / | `tacs_Uniform_Long_Plaid_Black2`
+Object | `tacs_Uniform_Long_Plaid_Buffalo_Kneepads` | / | `tacs_Uniform_Long_Plaid_Buffalo`
+Object | `tacs_Uniform_Long_Plaid_Buffalo2_Kneepads` | / | `tacs_Uniform_Long_Plaid_Buffalo2`
+Object | `tacs_Uniform_Long_Plaid_Earth_Kneepads` | / | `tacs_Uniform_Long_Plaid_Earth`
+Object | `tacs_Uniform_Long_Plaid_Earth2_Kneepads` | / | `tacs_Uniform_Long_Plaid_Earth2`
+Object | `tacs_Uniform_Long_Plaid_Earth3_Kneepads` | / | `tacs_Uniform_Long_Plaid_Earth3`
+Object | `tacs_Uniform_Long_Plaid_Foliage_Kneepads` | / | `tacs_Uniform_Long_Plaid_Foliage`
+Object | `tacs_Uniform_Long_Plaid_Foliage2_Kneepads` | / | `tacs_Uniform_Long_Plaid_Foliage2`
+Object | `tacs_Uniform_Long_Plaid_Foliage3_Kneepads` | / | `tacs_Uniform_Long_Plaid_Foliage3`
+Object | `tacs_Uniform_Long_Plaid_MacMillan_Ancient_Kneepads` | / | `tacs_Uniform_Long_Plaid_MacMillan_Ancient`
+Object | `tacs_Uniform_Long_Plaid_Melville_2_Black_Lines_Kneepads` | / | `tacs_Uniform_Long_Plaid_Melville_2_Black_Lines`
+Object | `tacs_Uniform_Long_Plaid_MacMillan_Hunting_Ancient_Kneepads` | / | `tacs_Uniform_Long_Plaid_MacMillan_Hunting_Ancient`
+Object | `tacs_Uniform_Long_Plaid_MacMillan_Dress_Kneepads` | / | `tacs_Uniform_Long_Plaid_MacMillan_Dress`
+Object | `tacs_Uniform_Long_Plaid_Melville_Kneepads` | / | `tacs_Uniform_Long_Plaid_Melville`
+Object | `tacs_Uniform_Rolled_Black` | / | `tacs_Uniform_Long_Black`
+Object | `tacs_Uniform_Rolled_Earth` | / | `tacs_Uniform_Long_Earth`
+Object | `tacs_Uniform_Rolled_Pattern_Foliage` | / | `tacs_Uniform_Long_Pattern_Foliage`
+Object | `tacs_Uniform_Rolled_Plaid_Black` | / | `tacs_Uniform_Long_Plaid_Black`
+Object | `tacs_Uniform_Rolled_Plaid_Black2` | / | `tacs_Uniform_Long_Plaid_Black2`
+Object | `tacs_Uniform_Rolled_Plaid_Buffalo` | / | `tacs_Uniform_Long_Plaid_Buffalo`
+Object | `tacs_Uniform_Rolled_Plaid_Buffalo2` | / | `tacs_Uniform_Long_Plaid_Buffalo2`
+Object | `tacs_Uniform_Rolled_Plaid_Earth` | / | `tacs_Uniform_Long_Plaid_Earth`
+Object | `tacs_Uniform_Rolled_Plaid_Earth2` | / | `tacs_Uniform_Long_Plaid_Earth2`
+Object | `tacs_Uniform_Rolled_Plaid_Earth3` | / | `tacs_Uniform_Long_Plaid_Earth3`
+Object | `tacs_Uniform_Rolled_Plaid_Foliage` | / | `tacs_Uniform_Long_Plaid_Foliage`
+Object | `tacs_Uniform_Rolled_Plaid_Foliage2` | / | `tacs_Uniform_Long_Plaid_Foliage2`
+Object | `tacs_Uniform_Rolled_Plaid_Foliage3` | / | `tacs_Uniform_Long_Plaid_Foliage3`
+Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Ancient` | / | `tacs_Uniform_Long_Plaid_MacMillan_Ancient`
+Object | `tacs_Uniform_Rolled_Plaid_Melville_2_Black_Lines` | / | `tacs_Uniform_Long_Plaid_Melville_2_Black_Lines`
+Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Hunting_Ancient` | / | `tacs_Uniform_Long_Plaid_MacMillan_Hunting_Ancient`
+Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Dress` | / | `tacs_Uniform_Long_Plaid_MacMillan_Dress`
+Object | `tacs_Uniform_Rolled_Plaid_Melville` | / | `tacs_Uniform_Long_Plaid_Melville`
+Object | `tacs_Uniform_Rolled_Black_Kneepads` | / | `tacs_Uniform_Rolled_Black`
+Object | `tacs_Uniform_Rolled_Earth_Kneepads` | / | `tacs_Uniform_Rolled_Earth`
+Object | `tacs_Uniform_Rolled_Pattern_Foliage_Kneepads` | / | `tacs_Uniform_Rolled_Pattern_Foliage`
+Object | `tacs_Uniform_Rolled_Plaid_Black_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Black`
+Object | `tacs_Uniform_Rolled_Plaid_Black2_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Black2`
+Object | `tacs_Uniform_Rolled_Plaid_Buffalo_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Buffalo`
+Object | `tacs_Uniform_Rolled_Plaid_Buffalo2_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Buffalo2`
+Object | `tacs_Uniform_Rolled_Plaid_Earth_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Earth`
+Object | `tacs_Uniform_Rolled_Plaid_Earth2_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Earth2`
+Object | `tacs_Uniform_Rolled_Plaid_Earth3_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Earth3`
+Object | `tacs_Uniform_Rolled_Plaid_Foliage_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Foliage`
+Object | `tacs_Uniform_Rolled_Plaid_Foliage2_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Foliage2`
+Object | `tacs_Uniform_Rolled_Plaid_Foliage3_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Foliage3`
+Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Ancient_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_MacMillan_Ancient`
+Object | `tacs_Uniform_Rolled_Plaid_Melville_2_Black_Lines_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Melville_2_Black_Lines`
+Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Hunting_Ancient_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_MacMillan_Hunting_Ancient`
+Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Dress_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_MacMillan_Dress`
+Object | `tacs_Uniform_Rolled_Plaid_Melville_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Melville`
 Object | `tacs_C130J_I_Theseus` | / | `CUP_B_C130J_USMC`
 Object | `tacs_C130J_B_Theseus` | / | `tacs_C130J_I_Theseus`
 Object | `tacs_Goggles_Black` | Tactical Goggles (Black) | `G_Combat`
@@ -273,7 +420,7 @@ Object | `tacs_BWA3_B_Eagle_Tan` | Eagle IV (Tan) | `tacs_BWA3_I_Eagle_Tan`
 Object | `tacs_BWA3_I_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `BWA3_Eagle_FLW100_Fleck`
 Object | `tacs_BWA3_B_Eagle_FLW100_Tan` | Eagle IV (FLW 100) (Tan) | `tacs_BWA3_I_Eagle_FLW100_Tan`
 
-_Total: 270_
+_Total: 417_
 
 **Legend:**  
 Object - Standard object  
