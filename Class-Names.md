@@ -108,6 +108,7 @@ Object | `tacs_Backpack_Kitbag_Medic_Green` | Kitbag Medic (Green) | `B_Kitbag_B
 Object | `tacs_Backpack_Kitbag_Medic_Sage` | Kitbag Medic (Sage) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_Tan` | Kitbag Medic (Tan) | `B_Kitbag_Base`
 Object | `tacs_Backpack_Kitbag_Medic_RGR` | Kitbag Medic (RGR) | `B_Kitbag_Base`
+Object | `tacs_Backpack_Kitbag_Medic_Grey` | Kitbag Medic (Grey) | `B_Kitbag_Base`
 Object | `tacs_Backpack_ViperHarness_Coyote` | Viper Harness (Coyote) | `B_ViperHarness_base_F`
 Object | `tacs_Backpack_ViperHarness_Green` | Viper Harness (Green) | `B_ViperHarness_base_F`
 Object | `tacs_Backpack_ViperLightHarness_Coyote` | Viper Light Harness (Coyote) | `B_ViperLightHarness_base_F`
@@ -420,7 +421,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 417_
+_Total: 418_
 
 **Legend:**  
 Object - Standard object  
