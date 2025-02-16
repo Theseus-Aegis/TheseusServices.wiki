@@ -272,24 +272,28 @@ Item | `tacs_Item_Helmet_Modular_Coyote` | Advanced Modular Helmet (Coyote) | `H
 Item | `tacs_Item_Helmet_Modular_AU` | Advanced Modular Helmet (A-TACS AU) | `Headgear_H_HelmetHBK_F`
 Item | `tacs_Item_Helmet_Modular_FG` | Advanced Modular Helmet (A-TACS FG) | `Headgear_H_HelmetHBK_F`
 Item | `tacs_Item_Helmet_Modular_RGR` | Advanced Modular Helmet (RGR) | `Headgear_H_HelmetHBK_F`
+Item | `tacs_Item_Helmet_Modular_Grijs` | Advanced Modular Helmet (Grijs) | `Headgear_H_HelmetHBK_F`
 Item | `tacs_Item_Helmet_Modular_Headset_Black` | Advanced Modular Helmet, Headset (Black) | `Headgear_H_HelmetHBK_headset_F`
 Item | `tacs_Item_Helmet_Modular_Headset_Green` | Advanced Modular Helmet, Headset (Green) | `Headgear_H_HelmetHBK_headset_F`
 Item | `tacs_Item_Helmet_Modular_Headset_Coyote` | Advanced Modular Helmet, Headset (Coyote) | `Headgear_H_HelmetHBK_headset_F`
 Item | `tacs_Item_Helmet_Modular_Headset_AU` | Advanced Modular Helmet, Headset (A-TACS AU) | `Headgear_H_HelmetHBK_headset_F`
 Item | `tacs_Item_Helmet_Modular_Headset_FG` | Advanced Modular Helmet, Headset (A-TACS FG) | `Headgear_H_HelmetHBK_headset_F`
 Item | `tacs_Item_Helmet_Modular_Headset_RGR` | Advanced Modular Helmet, Headset (RGR) | `Headgear_H_HelmetHBK_headset_F`
+Item | `tacs_Item_Helmet_Modular_Headset_Grijs` | Advanced Modular Helmet, Headset (Grijs) | `Headgear_H_HelmetHBK_headset_F`
 Item | `tacs_Item_Helmet_Modular_Chops_Black` | Advanced Modular Helmet, Chops (Black) | `Headgear_H_HelmetHBK_chops_F`
 Item | `tacs_Item_Helmet_Modular_Chops_Green` | Advanced Modular Helmet, Chops (Green) | `Headgear_H_HelmetHBK_chops_F`
 Item | `tacs_Item_Helmet_Modular_Chops_Coyote` | Advanced Modular Helmet, Chops (Coyote) | `Headgear_H_HelmetHBK_chops_F`
 Item | `tacs_Item_Helmet_Modular_Chops_AU` | Advanced Modular Helmet, Chops (A-TACS AU) | `Headgear_H_HelmetHBK_chops_F`
 Item | `tacs_Item_Helmet_Modular_Chops_FG` | Advanced Modular Helmet, Chops (A-TACS FG) | `Headgear_H_HelmetHBK_chops_F`
 Item | `tacs_Item_Helmet_Modular_Chops_RGR` | Advanced Modular Helmet, Chops (RGR) | `Headgear_H_HelmetHBK_chops_F`
+Item | `tacs_Item_Helmet_Modular_Chops_Grijs` | Advanced Modular Helmet, Chops (Grijs) | `Headgear_H_HelmetHBK_chops_F`
 Item | `tacs_Item_Helmet_Modular_Ear_Black` | Advanced Modular Helmet, Ear Protection (Black) | `Headgear_H_HelmetHBK_ear_F`
 Item | `tacs_Item_Helmet_Modular_Ear_Green` | Advanced Modular Helmet, Ear Protection (Green) | `Headgear_H_HelmetHBK_ear_F`
 Item | `tacs_Item_Helmet_Modular_Ear_Coyote` | Advanced Modular Helmet, Ear Protection (Coyote) | `Headgear_H_HelmetHBK_ear_F`
 Item | `tacs_Item_Helmet_Modular_Ear_AU` | Advanced Modular Helmet, Ear Protection (A-TACS AU) | `Headgear_H_HelmetHBK_ear_F`
 Item | `tacs_Item_Helmet_Modular_Ear_FG` | Advanced Modular Helmet, Ear Protection (A-TACS FG) | `Headgear_H_HelmetHBK_ear_F`
 Item | `tacs_Item_Helmet_Modular_Ear_RGR` | Advanced Modular Helmet, Ear Protection (RGR) | `Headgear_H_HelmetHBK_ear_F`
+Item | `tacs_Item_Helmet_Modular_Ear_Grijs` | Advanced Modular Helmet, Ear Protection (Grijs) | `Headgear_H_HelmetHBK_ear_F`
 Object | `tacs_Cap_Headphones_BlackLogo` | Cap Headphones (Black) Logo | `H_Cap_headphones`
 Object | `tacs_Cap_BlackLogo` | Cap (Black) Logo | `H_Cap_red`
 Object | `tacs_Cap_TanLogo` | Cap (Tan) Logo | `H_Cap_red`
@@ -313,24 +317,28 @@ Object | `tacs_Helmet_Modular_Coyote` | Advanced Modular Helmet (Coyote) | `H_He
 Object | `tacs_Helmet_Modular_AU` | Advanced Modular Helmet (A-TACS AU) | `H_HelmetHBK_F`
 Object | `tacs_Helmet_Modular_FG` | Advanced Modular Helmet (A-TACS FG) | `H_HelmetHBK_F`
 Object | `tacs_Helmet_Modular_RGR` | Advanced Modular Helmet (RGR) | `H_HelmetHBK_F`
+Object | `tacs_Helmet_Modular_Grijs` | Advanced Modular Helmet (Grijs) | `H_HelmetHBK_F`
 Object | `tacs_Helmet_Modular_Chops_Black` | Advanced Modular Helmet, Chops (Black) | `H_HelmetHBK_chops_F`
 Object | `tacs_Helmet_Modular_Chops_Green` | Advanced Modular Helmet, Chops (Green) | `H_HelmetHBK_chops_F`
 Object | `tacs_Helmet_Modular_Chops_Coyote` | Advanced Modular Helmet, Chops (Coyote) | `H_HelmetHBK_chops_F`
 Object | `tacs_Helmet_Modular_Chops_AU` | Advanced Modular Helmet, Chops (A-TACS AU) | `H_HelmetHBK_chops_F`
 Object | `tacs_Helmet_Modular_Chops_FG` | Advanced Modular Helmet, Chops (A-TACS FG) | `H_HelmetHBK_chops_F`
 Object | `tacs_Helmet_Modular_Chops_RGR` | Advanced Modular Helmet, Chops (RGR) | `H_HelmetHBK_chops_F`
+Object | `tacs_Helmet_Modular_Chops_Grijs` | Advanced Modular Helmet, Chops (Grijs) | `H_HelmetHBK_chops_F`
 Object | `tacs_Helmet_Modular_Headset_Black` | Advanced Modular Helmet, Headset (Black) | `H_HelmetHBK_headset_F`
 Object | `tacs_Helmet_Modular_Headset_Green` | Advanced Modular Helmet, Headset (Green) | `H_HelmetHBK_headset_F`
 Object | `tacs_Helmet_Modular_Headset_Coyote` | Advanced Modular Helmet, Headset (Coyote) | `H_HelmetHBK_headset_F`
 Object | `tacs_Helmet_Modular_Headset_AU` | Advanced Modular Helmet, Headset (A-TACS AU) | `H_HelmetHBK_headset_F`
 Object | `tacs_Helmet_Modular_Headset_FG` | Advanced Modular Helmet, Headset (A-TACS FG) | `H_HelmetHBK_headset_F`
 Object | `tacs_Helmet_Modular_Headset_RGR` | Advanced Modular Helmet, Headset (RGR) | `H_HelmetHBK_headset_F`
+Object | `tacs_Helmet_Modular_Headset_Grijs` | Advanced Modular Helmet, Headset (Grijs) | `H_HelmetHBK_headset_F`
 Object | `tacs_Helmet_Modular_Ear_Black` | Advanced Modular Helmet, Ear Protection (Black) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_Green` | Advanced Modular Helmet, Ear Protection (Green) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_Coyote` | Advanced Modular Helmet, Ear Protection (Coyote) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_AU` | Advanced Modular Helmet, Ear Protection (A-TACS AU) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_FG` | Advanced Modular Helmet, Ear Protection (A-TACS FG) | `H_HelmetHBK_ear_F`
 Object | `tacs_Helmet_Modular_Ear_RGR` | Advanced Modular Helmet, Ear Protection (RGR) | `H_HelmetHBK_ear_F`
+Object | `tacs_Helmet_Modular_Ear_Grijs` | Advanced Modular Helmet, Ear Protection (Grijs) | `H_HelmetHBK_ear_F`
 Object | `tacs_Unit_I_Bodyguard` | Bodyguard | `tacs_Unit_Polo_TP_BS_TP_TB`
 Object | `tacs_Unit_B_Bodyguard` | Bodyguard | `tacs_Unit_I_Bodyguard`
 Object | `tacs_Unit_I_Contractor` | Contractor | `tacs_Unit_Combat_LS_BS_TP_TB`
@@ -421,7 +429,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 418_
+_Total: 426_
 
 **Legend:**  
 Object - Standard object  
