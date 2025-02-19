@@ -217,6 +217,10 @@ Object | `tacs_Uniform_Rolled_Plaid_MacMillan_Dress_Kneepads` | / | `tacs_Unifor
 Object | `tacs_Uniform_Rolled_Plaid_Melville_Kneepads` | / | `tacs_Uniform_Rolled_Plaid_Melville`
 Object | `tacs_C130J_I_Theseus` | / | `CUP_B_C130J_USMC`
 Object | `tacs_C130J_B_Theseus` | / | `tacs_C130J_I_Theseus`
+Object | `tacs_UH60_I_Theseus` | / | `CUP_B_UH60M_Unarmed_US`
+Object | `tacs_UH60_B_Theseus` | / | `tacs_UH60_I_Theseus`
+Object | `tacs_UH60_Minigun_I_Theseus` | / | `CUP_B_UH60M_US`
+Object | `tacs_UH60_Minigun_B_Theseus` | / | `tacs_UH60_Minigun_I_Theseus`
 Item | `tacs_Item_MX_BlackCamo` | MX (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_MX_GL_BlackCamo` | MX 3GL (Black Camo) | `Weapon_Base_F`
 Item | `tacs_Item_EBR_Black_F` | Mk14 Mod 1 EBR (Anodised Black) | `Weapon_Base_F`
@@ -429,7 +433,7 @@ Object | `tacs_rhs_m249_pip_eotech` | / | `rhs_weap_m249_pip_S`
 Object | `tacs_rhs_m4_m203_eotech_m952v` | / | `rhs_weap_m4_m203`
 Object | `tacs_rhs_sr25_m8541_harris` | / | `rhs_weap_sr25`
 
-_Total: 426_
+_Total: 430_
 
 **Legend:**  
 Object - Standard object  
